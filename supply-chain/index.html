@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Manufacturing assurance: Ardwell order promise and production</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;600&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#05081a;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;box-sizing:border-box;visibility:hidden;opacity:0;transition:opacity .25s}
+#stage>section.on{visibility:visible;opacity:1}
+#stage>section:not(.on) .in{animation:none}
+video.clip{display:block}
+#bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:8px 14px;
+ font:13px/1 Inter,Arial,sans-serif;color:#B8BFDC;background:linear-gradient(transparent,rgba(5,8,26,.85));opacity:0;transition:opacity .3s}
+body:hover #bar,#bar:focus-within{opacity:1}
+#bar button{background:rgba(255,255,255,.1);color:#EEF0FA;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+#bar button:hover{background:rgba(255,255,255,.2)}
+#prog{flex:1;height:3px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+#prog i{display:block;height:100%;background:#9C86FF;width:0;transition:width .25s}
+:root{
+  --navy:#0B1233; --ink:#14193A; --paper:#F5F6FA; --paper2:#E9ECF5; --muted:#4A5270; --muted-d:#B8BFDC;
+  --azure:#2347E0; --violet:#9C86FF; --pass:#1C7A50; --fail:#BE2F2F; --gap:#9A5B00; --line:#D3D8E8;
+}
+body{font-family:'Inter',Arial,sans-serif;color:var(--ink)}
+section{padding:128px;background:var(--paper);display:flex;flex-direction:column;gap:40px;counter-increment:page}
+section.dark{background:var(--navy);color:#EEF0FA}
+section.alt{background:var(--paper2)}
+h1,h2,h3{font-family:'Poppins',Arial,sans-serif;margin:0}
+h1{font-size:120px;font-weight:600;line-height:1.05}
+h2{font-size:64px;font-weight:600;line-height:1.12;color:var(--ink)}
+section.dark h2{color:#F3F4FB}
+h3{font-size:36px;font-weight:600;line-height:1.2}
+p{margin:0;font-size:32px;line-height:1.4}
+.eyebrow{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--azure)}
+section.dark .eyebrow{color:var(--violet)}
+.lede{font-size:36px;color:var(--muted);max-width:1400px}
+section.dark .lede{color:var(--muted-d)}
+.small{font-size:24px;color:var(--muted)}
+section.dark .small{color:var(--muted-d)}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--muted)}
+section.dark .foot{color:var(--muted-d)}
+.row{display:flex;gap:32px}
+.grow{flex:1}
+.card{flex:1;background:#FBFBFD;border:2px solid var(--line);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:16px}
+section.alt .card{background:#FBFBFD}
+.card p{font-size:28px;color:var(--muted)}
+.card .tag{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--azure)}
+.card .ok{font-size:28px;font-weight:600;color:var(--pass)}
+.card .bad{font-size:28px;font-weight:600;color:var(--fail)}
+.card .warn{font-size:28px;font-weight:600;color:var(--gap)}
+.card.top-pass{border-top:10px solid var(--pass)}
+.card.top-fail{border-top:10px solid var(--fail)}
+.big,.card .big{font-family:'Poppins',Arial,sans-serif;font-size:160px;font-weight:600;line-height:1}
+.card .big.pass{color:var(--pass)} .card .big.fail{color:var(--fail)} .card .big.gap{color:var(--gap)}
+.step{flex:1;display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:6px solid var(--azure)}
+.step .n{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;color:var(--azure);letter-spacing:2px}
+.step p{font-size:26px;color:var(--muted)}
+.step h3{font-size:34px}
+table.res{font-size:26px;color:var(--ink);width:100%}
+.mono{font-family:'Courier New',monospace;font-weight:600}
+.quote{font-family:'Poppins',Arial,sans-serif;font-size:56px;font-weight:600;line-height:1.2;max-width:1500px}
+.chain{display:flex;gap:16px;align-items:stretch}
+.link{flex:1;background:#FBFBFD;border:2px solid var(--line);border-radius:12px;padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.link .tag{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;color:var(--azure)}
+.link p{font-size:24px;color:var(--muted)}
+.clip{border-radius:10px;object-fit:contain;background:#0B1233;box-shadow:0 8px 32px rgba(11,18,51,.18)}
+.side{display:flex;flex-direction:column;gap:20px;flex:1;min-width:0}
+.side p{font-size:28px;color:var(--muted)}
+section.dark .side p{color:var(--muted-d)}
+.cap{font-size:24px;color:var(--muted)}
+section.dark .cap{color:var(--muted-d)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.in{animation:rise 520ms ease-out both;animation-delay:calc(var(--i,0) * 120ms)}
+table.layers{border-collapse:collapse;width:100%;font-size:26px}
+table.layers th{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;color:var(--muted);text-align:left;padding:14px 20px;border-bottom:2px solid var(--line)}
+table.layers td{padding:14px 20px;border-bottom:2px solid var(--line);color:var(--ink)}
+table.layers td.n{text-align:right;font-weight:600}
+table.layers tr.bad td{background:#FBECEC}
+table.layers td.red{color:var(--fail);font-weight:600}
+table.layers td.green{color:var(--pass);font-weight:600}
+.card .badge{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;color:var(--azure);background:#E6EBFC;border-radius:8px;padding:8px 14px;align-self:flex-start}
+.card .fit{font-size:26px}
+.chain .link h3{font-size:30px}
+.rowlabel{font-family:'Poppins',Arial,sans-serif;font-size:24px;font-weight:600;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+
+</style></head>
+<body>
+<div id="stage">
+<section id="cover" class="dark" style="justify-content:center;gap:36px">
+<p class="eyebrow">Ardwell Drive Systems · SAP S/4HANA · Manufacturing assurance · Order promise and production</p>
+<h1>Saved on screen.<br>Wrong in the books.</h1>
+<p class="lede">Mozark’s AI agent tested Ardwell’s manufacturing policy in SAP, then checked what SAP actually planned, issued and costed behind each screen.</p>
+<p class="foot">mozark · Manufacturing assurance demo · December 2026</p>
+
+</section>
+
+<section id="problem" style="justify-content:center">
+<p class="eyebrow">The problem</p>
+<p class="quote">“Confirmed” and “Confirmation saved” are not proof that the plant can deliver, or that the books are right.</p>
+<div class="row" style="margin-top:24px">
+<div class="card in" style="--i:0"><h3>The promise</h3><p>Sales confirms a delivery date from SAP’s availability check. The check is only as good as the lead times in the material master.</p></div>
+<div class="card in" style="--i:1"><h3>The shop floor</h3><p>A confirmation backflushes components. If the issue fails, SAP still saves the confirmation and parks the error in COGI.</p></div>
+<div class="card in" style="--i:2"><h3>The cost</h3><p>Missed delivery dates, stock that doesn’t match the shelf and orders that carry no material cost, found at month end or by the customer.</p></div>
+</div>
+
+</section>
+
+<section id="usecases" class="alt">
+<p class="eyebrow">Three use cases · drawn from SAP Best Practices</p>
+<h2>SAP’s own manufacturing scenarios, tested where they can go wrong</h2>
+<div class="row" style="align-items:stretch">
+<div class="card top-fail in" style="--i:0"><p class="tag">Use case 1 · TC-1</p><h3>A delivery promise the factory can’t keep</h3><p class="badge">SAP BP BJE · Make-to-Order</p><p class="badge">SAP BP J44 · MRP</p><p class="fit">SAP’s flow: the customer order drives MRP, production and component purchasing. Ours adds the check SAP leaves to people: is the date feasible?</p></div>
+<div class="card top-fail in" style="--i:1"><p class="tag">Use case 2 · TC-10</p><h3>A factory job marked done that never reaches the books</h3><p class="badge">SAP BP BJ5 · Make-to-Stock</p><p class="fit">SAP’s flow: production order, release, confirmation with backflush, goods receipt. Ours checks the issues and costs really posted.</p></div>
+<div class="card top-pass in" style="--i:2"><p class="tag">Use case 3 · TC-5</p><h3>A normal order that works</h3><p class="badge">SAP BP BJE · Make-to-Order</p><p class="fit">SAP’s standard flow run cleanly: the passing baseline that proves the checks are sound.</p></div>
+</div>
+
+</section>
+
+<section id="approach">
+<p class="eyebrow">How Mozark tested it</p>
+<h2>Six steps, from Ardwell’s policy to an explained defect</h2>
+<div class="row" style="gap:28px;margin-top:16px">
+<div class="step in" style="--i:0"><p class="n">1 · GATHER</p><h3>Requirements</h3><p>The AI Author reads SAP facts plus manufacturing policy MFG-1 to MFG-5: 6 requirements.</p></div>
+<div class="step in" style="--i:1"><p class="n">2 · DESIGN</p><h3>Test cases</h3><p>11 test cases, positive and negative, each linked to its acceptance criteria.</p></div>
+<div class="step in" style="--i:2"><p class="n">3 · AUTOMATE</p><h3>Agent in SAP</h3><p>Web Studio’s AI agent runs the plain-English steps in live SAP: VA01, CO02, CO11N.</p></div>
+</div>
+<div class="row" style="gap:28px">
+<div class="step in" style="--i:3"><p class="n">4 · VERIFY</p><h3>Screen vs backend</h3><p>Schedule lines, stock, purchase requisitions, COGI, material documents and order costs.</p></div>
+<div class="step in" style="--i:4"><p class="n">5 · REPORT</p><h3>TCM</h3><p>One upload: test run TR-2 and two bugs with the evidence.</p></div>
+<div class="step in" style="--i:5"><p class="n">6 · EXPLAIN</p><h3>Failure Intelligence</h3><p>The AI classifies each failure and names its cause.</p></div>
+</div>
+
+</section>
+
+<section id="watch-gather" class="alt">
+<p class="eyebrow">Watch · Gather · AI Author</p>
+<h2>From a data pack to six requirements</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/1-requirements-from-the-data-pack.jpg" src="media/1-requirements-from-the-data-pack.mp4" style="width:1088px;height:612px" aria-label="Six AI-drafted requirements in the Ardwell TCM project, then REQ-1 Feasible Delivery Promise with its acceptance criteria"></video>
+<div class="side"><p>The data pack: live facts from SAP client 650 plus Ardwell’s manufacturing policy.</p><p>REQ-1: a confirmed date is never earlier than component availability plus production and goods receipt time. All 3 acceptance criteria are covered by test cases.</p><p class="cap">1 min 7 s</p></div>
+</div>
+
+</section>
+
+<section id="watch-design" class="alt">
+<p class="eyebrow">Watch · Design · AI Author</p>
+<h2>Eleven test cases from the requirements</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/2-test-cases-linked-to-requirements.jpg" src="media/2-test-cases-linked-to-requirements.mp4" style="width:1088px;height:612px" aria-label="Eleven AI-drafted test cases in TCM, then test case TC-10 with its steps and links"></video>
+<div class="side"><p>Sales orders, production orders and confirmations, positive and negative.</p><p>TC-10 releases a gearbox order with missing parts and confirms it on the shop floor. It links to REQ-3, its run TR-2 and its bug BUG-2.</p><p class="cap">55 s</p></div>
+</div>
+
+</section>
+
+<section id="scoreboard" class="alt">
+<p class="eyebrow">Results · test run TR-2</p>
+<h2>SAP saved every document. Two of three are wrong behind the screen.</h2>
+<div class="row" style="margin-top:24px">
+<div class="card in" style="--i:0"><p class="big pass">1</p><h3>Passed</h3><p>A 20-motor order confirmed for 15 Feb. Feasible from 18 Dec, so the promise holds (TC-5).</p></div>
+<div class="card in" style="--i:1"><p class="big fail">1</p><h3>Promise failure</h3><p>200 motors confirmed for 28 Dec. The plant can’t ship before 13 Jan (TC-1, MFG-1).</p></div>
+<div class="card in" style="--i:2"><p class="big fail">1</p><h3>Posting failure</h3><p>Gearbox job confirmed. Bearings never issued, never costed (TC-10, MFG-3, MFG-4, MFG-5).</p></div>
+</div>
+<p class="foot">Every verdict is confirmed in the SAP backend (client 650), not just on screen.</p>
+
+</section>
+
+<section id="promise">
+<p class="eyebrow">Use case 1 · TC-1 · Policy MFG-1</p>
+<h2>SAP promises 28 December. The plant can’t ship before 13 January.</h2>
+<table class="layers">
+<tr><th>Layer</th><th>What was checked</th><th>Hero · sales order 9 · 200 × ADW-MTR220</th><th>Baseline · sales order 10 · 20 × ADW-MTR075</th></tr>
+<tr><td>Screen</td><td>Create Sales Order (VA01)</td><td>Confirmed 28 Dec 2026, no warning</td><td>Confirmed 15 Feb 2027</td></tr>
+<tr class="bad"><td>Database</td><td>Component stock and lead time</td><td class="n red">Castings 0 in stock · 25 days · arrive 9 Jan</td><td class="n">Components in stock</td></tr>
+<tr class="bad"><td>Database</td><td>Earliest feasible date</td><td class="n red">13 Jan 2027</td><td class="n">18 Dec 2026</td></tr>
+<tr class="bad"><td>Database</td><td>Motor replenishment lead time</td><td class="n red">3 days · should be 30</td><td class="n">30 days</td></tr>
+<tr><td colspan="2"><b>Policy MFG-1 versus what happened</b></td><td class="n red">Promised 16 days too early · fail</td><td class="n green">Date holds · pass</td></tr>
+</table>
+
+</section>
+
+<section id="watch-promise" class="dark">
+<p class="eyebrow">Watch · TC-1 · Hero</p>
+<h2>200 motors promised for an impossible date</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/3-hero-delivery-promise-the-factory-cannot-keep.jpg" src="media/3-hero-delivery-promise-the-factory-cannot-keep.mp4" style="width:1088px;height:612px" aria-label="The AI agent creating a sales order for 200 ADW-MTR220 motors in SAP VA01, confirmed for 28 December 2026"></video>
+<div class="side"><p>The agent signs in as a sales rep and orders 200 × ADW-MTR220 for Westline Packaging Machinery: 82,000.00 USD.</p><p>SAP confirms all 200 for 28 December with no warning. The backend check fails: earliest feasible date 13 January.</p><p class="cap">2 min</p></div>
+</div>
+
+</section>
+
+<section id="backflush">
+<p class="eyebrow">Use case 2 · TC-10 · Policies MFG-3, MFG-4, MFG-5</p>
+<h2>The job is confirmed. The bearings never reach the books.</h2>
+<table class="layers">
+<tr><th>Layer</th><th>What was checked</th><th>Hero · production order 1000021</th><th>Before the change · order 1000001</th></tr>
+<tr><td>Screen</td><td>Confirm Production Order (CO11N)</td><td>“Confirmation saved (Goods movements: 1, failed: 1)”</td><td>“Confirmation of order saved”</td></tr>
+<tr class="bad"><td>Database</td><td>COGI error list</td><td class="n red">100 × ADW-BRG62 stuck · location 171B empty</td><td class="n">Empty</td></tr>
+<tr class="bad"><td>Database</td><td>Goods issue (movement 261)</td><td class="n red">None · 0 of 100 issued</td><td class="n">100 bearings from 171A</td></tr>
+<tr class="bad"><td>Database</td><td>Bearing cost on the order</td><td class="n red">0.00 of 980.00 USD</td><td class="n">980.00 USD</td></tr>
+<tr><td colspan="2"><b>Policies versus what happened</b></td><td class="n red">50 gearboxes received, parts not consumed · fail</td><td class="n green">All layers agree · pass</td></tr>
+</table>
+
+</section>
+
+<section id="watch-backflush" class="dark">
+<p class="eyebrow">Watch · TC-10 · Hero</p>
+<h2>Gearbox job confirmed, goods movement failed</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/4-hero-job-confirmed-but-never-reaches-the-books.jpg" src="media/4-hero-job-confirmed-but-never-reaches-the-books.mp4" style="width:1088px;height:612px" aria-label="The AI agent releasing production order 1000021 in CO02 and confirming it in CO11N, with SAP listing goods movements with errors"></video>
+<div class="side"><p>The agent releases order 1000021 despite missing parts, then confirms a yield of 50 on the shop floor.</p><p>SAP lists goods movements with errors. The operator answers No: “Confirmation saved (Goods movements: 1, failed: 1)”. Easy to wave through.</p><p class="cap">2 min 24 s</p></div>
+</div>
+
+</section>
+
+<section id="watch-baseline" class="alt">
+<p class="eyebrow">Watch · TC-5 · Baseline</p>
+<h2>A normal order: the promise holds</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/5-pass-feasible-order-february.jpg" src="media/5-pass-feasible-order-february.mp4" style="width:1088px;height:612px" aria-label="The AI agent creating sales order 10 for 20 ADW-MTR075 motors, confirmed for 15 February 2027"></video>
+<div class="side"><p>Same agent, same checks: 20 × ADW-MTR075 for Coastal Conveyor Systems, 4,900.00 USD.</p><p>Confirmed for 15 February, feasible from 18 December. MFG-1 passes.</p><p class="cap">1 min 43 s</p></div>
+</div>
+
+</section>
+
+<section id="cause" class="alt">
+<p class="eyebrow">Root cause · one setting each</p>
+<h2>Two small master-data changes. Two silent failures.</h2>
+<p class="rowlabel">Use case 1 · delivery promise</p>
+<div class="chain">
+<div class="link in" style="--i:0;border-color:#BE2F2F"><p class="tag" style="color:#BE2F2F">Material master</p><h3>Lead time 3 days</h3><p>Should be 30</p></div>
+<div class="link in" style="--i:1"><p class="tag">Availability check</p><h3>Skips the castings</h3><p>0 in stock, 25 days</p></div>
+<div class="link in" style="--i:2"><p class="tag">Screen</p><h3>Confirmed 28 Dec</h3><p>No warning</p></div>
+<div class="link in" style="--i:3;border-color:#BE2F2F"><p class="tag" style="color:#BE2F2F">Reality</p><h3>13 Jan at best</h3><p>Promise broken</p></div>
+</div>
+<p class="rowlabel">Use case 2 · production confirmation</p>
+<div class="chain">
+<div class="link in" style="--i:4;border-color:#BE2F2F"><p class="tag" style="color:#BE2F2F">Bill of materials</p><h3>Bearings from 171B</h3><p>Empty; 1,900 in 171A</p></div>
+<div class="link in" style="--i:5"><p class="tag">Backflush</p><h3>Fails into COGI</h3><p>No goods issue</p></div>
+<div class="link in" style="--i:6"><p class="tag">Screen</p><h3>Confirmation saved</h3><p>“failed: 1” in small print</p></div>
+<div class="link in" style="--i:7;border-color:#BE2F2F"><p class="tag" style="color:#BE2F2F">Books</p><h3>0 of 980 USD</h3><p>Stock and cost wrong</p></div>
+</div>
+
+</section>
+
+<section id="fi">
+<p class="eyebrow">Report and explain · TCM and Failure Intelligence</p>
+<h2>One upload, two bugs, both explained</h2>
+<div class="row" style="align-items:stretch">
+<div class="card in" style="--i:0;flex:1.4"><p class="tag">TC-1 · BUG-1</p><p class="bad">Actual bug · 69% confidence</p><p>The availability check confirmed 28 Dec because ADW-MTR220’s replenishment lead time (MARC-WZEIT) is 3 days instead of 30.</p></div>
+<div class="card in" style="--i:1;flex:1.4"><p class="tag">TC-10 · BUG-2</p><p class="bad">Actual bug · 67% confidence</p><p>The backflush of 100 × ADW-BRG62 failed for lack of unrestricted stock, so no goods issue and no bearing cost.</p></div>
+<div class="card in" style="--i:2"><p class="tag">TC-5</p><p class="ok">Passed</p><p>Feasible order, date holds.</p></div>
+</div>
+<p class="lede">Test run TR-2 in the Ardwell project: 3 results, 1 passed, 2 failed. Both bugs were filed from the failures and carry the SAP backend evidence.</p>
+
+</section>
+
+<section id="watch-fi" class="alt">
+<p class="eyebrow">Watch · Report and explain · TCM</p>
+<h2>Test run TR-2, Failure Intelligence and BUG-2</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<video class="clip" controls playsinline preload="none" poster="media/6-results-and-failure-intelligence.jpg" src="media/6-results-and-failure-intelligence.mp4" style="width:1088px;height:612px" aria-label="Test run TR-2 in TCM with Failure Intelligence analyses of TC-10 and TC-1, then BUG-2 with its backend evidence attached"></video>
+<div class="side"><p>TR-2: TC-5 passed, TC-1 and TC-10 failed.</p><p>Failure Intelligence explains both failures; BUG-2 carries the backend check results as evidence.</p><p class="cap">1 min 38 s</p></div>
+</div>
+
+</section>
+
+<section id="close" class="dark" style="justify-content:center;gap:40px">
+<p class="eyebrow">What Mozark gives a manufacturing team</p>
+<h2 style="font-size:80px">Every promise and posting tested where SAP decides</h2>
+<div class="row" style="gap:28px">
+<div class="step in" style="--i:0;border-top-color:#9C86FF"><h3 style="color:#F3F4FB">Tests from your policy</h3><p style="color:#B8BFDC">Requirements and test cases from your planning rules and SAP records.</p></div>
+<div class="step in" style="--i:1;border-top-color:#9C86FF"><h3 style="color:#F3F4FB">An agent that runs SAP</h3><p style="color:#B8BFDC">Plain-English steps in live SAP, recorded sessions, no scripting.</p></div>
+<div class="step in" style="--i:2;border-top-color:#9C86FF"><h3 style="color:#F3F4FB">Backend verdicts</h3><p style="color:#B8BFDC">Dates, stock, COGI and costs agree with the screen, or the bug says where they don’t.</p></div>
+</div>
+<p class="foot">Next for Ardwell: component availability at release, order cost and inventory accuracy (already in TCM), then SAP BP 1E1 and 31L</p>
+
+</section>
+
+</div>
+<div id="bar"><button id="prev" aria-label="Previous slide">&larr;</button><span id="num"></span><div id="prog"><i></i></div><button id="next" aria-label="Next slide">&rarr;</button><button id="fs">Full screen</button></div>
+<script>
+(function(){
+  var st=document.getElementById('stage'),S=[].slice.call(st.children),cur=0;
+  function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='scale('+k+') translate(-50%,-50%)';}
+  function go(i){
+    i=Math.max(0,Math.min(S.length-1,i));
+    S[cur].querySelectorAll('video').forEach(function(v){v.pause();});
+    S[cur].classList.remove('on');cur=i;S[cur].classList.add('on');
+    document.getElementById('num').textContent=(cur+1)+' / '+S.length;
+    document.querySelector('#prog i').style.width=((cur+1)/S.length*100)+'%';
+    history.replaceState(null,'','#'+(cur+1));
+  }
+  addEventListener('resize',fit);fit();
+  addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(n>0&&n-1!==cur)go(n-1);});
+  var h=parseInt(location.hash.slice(1),10);S[0].classList.add('on');go(h>0?h-1:0);
+  addEventListener('keydown',function(e){
+    if(e.target.tagName==='VIDEO'&&(e.key===' '||e.key==='ArrowLeft'||e.key==='ArrowRight'))return;
+    if(['ArrowRight','PageDown',' ','ArrowDown'].indexOf(e.key)>=0){e.preventDefault();go(cur+1);}
+    else if(['ArrowLeft','PageUp','ArrowUp'].indexOf(e.key)>=0){e.preventDefault();go(cur-1);}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);
+    else if(e.key==='f')toggleFs();
+  });
+  st.addEventListener('click',function(e){
+    if(e.target.closest('video,a,button'))return;
+    go(e.clientX<innerWidth/3?cur-1:cur+1);
+  });
+  var x0=null;
+  addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>50&&!e.target.closest('video'))go(cur+(dx<0?1:-1));x0=null;});
+  function toggleFs(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen();}
+  document.getElementById('prev').onclick=function(){go(cur-1);};
+  document.getElementById('next').onclick=function(){go(cur+1);};
+  document.getElementById('fs').onclick=toggleFs;
+})();
+</script>
+</body></html>
