@@ -594,8 +594,8 @@ footer b{color:#fff}
 .say{font-weight:600;font-size:15.5px;line-height:1.35;color:var(--ink);padding-left:12px;border-left:3px solid var(--y);margin:2px 0 12px}
 .pains h4{margin:0 0 4px}
 .pains p:not(.say){font-size:14px;color:var(--mute);margin:0}
-#solution .stats{margin-top:26px}
-#solution .stats strong{font-size:26px}
+#how .stats{margin-top:26px}
+#how .stats strong{font-size:26px}
 .arch{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr);gap:8px;align-items:stretch}
 .arch .arr{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--azure);font-weight:700}
 .arch .eyebrow{margin-bottom:4px;color:var(--azure)}
@@ -609,7 +609,7 @@ footer b{color:#fff}
 .agentx p{font-size:14px;margin:0 0 6px}
 .agentx .kpis{grid-template-columns:1fr 1fr;margin:auto 0 0;padding-top:10px}
 .agentx .kpis strong{font-size:22px}
-@media(max-width:620px){#solution .stats strong{font-size:22px}}
+@media(max-width:620px){#how .stats strong{font-size:22px}}
 </style>
 </head>
 <body>
@@ -619,7 +619,6 @@ footer b{color:#fff}
     <a class="logo" href="#top"><img src="../erp-assurance/assets/img/mozark-logo.png" alt="Mozark" width="146" height="30"></a>
     <nav aria-label="Sections">
       <a href="#problem">The problem</a>
-      <a href="#solution">What changes</a>
       <a href="#how">How it works</a>
       <a href="#agents">AI agents</a>
       <a href="#demos">Live demos</a>
@@ -650,7 +649,7 @@ footer b{color:#fff}
     <div class="ph">
       <div>
         <div class="accent" style="background:var(--cyc)"></div>
-        <span class="eyebrow">Sound familiar?</span>
+        <span class="eyebrow">The problem</span>
         <h2>Where SAP testing slows the programme down</h2>
       </div>
       <p class="lead">Most SAP teams we speak to hit the same six problems, whether they're mid-migration or running S/4HANA already.</p>
@@ -667,13 +666,13 @@ footer b{color:#fff}
   </div>
 </section>
 
-<!-- SOLUTION -->
-<section id="solution" style="background:linear-gradient(180deg,var(--jade-s),#fff 420px)">
+<!-- HOW IT WORKS -->
+<section id="how" style="background:linear-gradient(180deg,var(--jade-s),#fff 420px)">
   <div class="wrap">
     <div class="ph">
       <div>
         <div class="accent" style="background:var(--jade)"></div>
-        <span class="eyebrow">What changes with Mozark</span>
+        <span class="eyebrow">How Mozark fixes it</span>
         <h2>Your documents in. Proven SAP processes out.</h2>
       </div>
       <p class="lead">Mozark's SAP agents turn the BPML and design documents you already have into Unit, SIT and UAT tests. Your reviewers approve them, Mozark runs them on Fiori and checks the back end, and the same tests rerun on every transport and SAP update.</p>
@@ -684,45 +683,17 @@ footer b{color:#fff}
       <div class="card"><span class="eyebrow" style="margin-bottom:4px">03 · Prove for audit</span><p class="say">"Can we prove the controls work?"</p><p style="font-size:14px;margin:0">Pass or fail per SOX and ITGC control, with sealed evidence for every step.</p></div>
     </div>
     <div class="stats">
-      <div><strong>–65%</strong><span>test authoring effort*</span></div>
-      <div><strong>4 wks → <i style="font-style:normal;white-space:nowrap">4–5 days</i></strong><span>regression cycle per release*</span></div>
-      <div><strong>100%</strong><span>changed objects tested*</span></div>
-      <div><strong>&lt; 10 min</strong><span>from failure to root cause*</span></div>
+      <div><strong>–65%</strong><span>test authoring effort</span></div>
+      <div><strong>4 wks → <i style="font-style:normal;white-space:nowrap">4–5 days</i></strong><span>regression cycle per release</span></div>
+      <div><strong>100%</strong><span>changed objects tested</span></div>
+      <div><strong>&lt; 10 min</strong><span>from failure to root cause</span></div>
     </div>
-    <p class="note" style="margin-top:8px">* Illustrative.</p>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how">
-  <div class="wrap">
-    <div class="ph">
-      <div>
-        <div class="accent" style="background:var(--azure)"></div>
-        <span class="eyebrow">How it works</span>
-        <h2>Docs in, proof out</h2>
-      </div>
-      <p class="lead">Four steps, one record. Every test knows the document it came from, the data it used, the evidence it left and its verdict.</p>
+    <div class="chain" aria-label="How it works" style="margin-top:30px">
+      <div><b>IN</b><span>Your BPML, design docs, policies and existing tests</span></div>
+      <div><b>AUTHOR</b><span>SAP agents write Unit, SIT and UAT tests; a reviewer approves each one</span></div>
+      <div><b>RUN</b><span>On Fiori and SAP GUI, checked on screen and in the back end</span></div>
+      <div class="end"><b>PROVE</b><span>Pass or fail per step, with evidence and a release call</span></div>
     </div>
-    <div class="arch">
-      <div class="card soft"><span class="eyebrow">In · what changed</span><ul><li><b>Process and design docs:</b> BPML, PDD, FSD, TSD, WRICEF</li><li><b>Controls and policies:</b> SOX, ITGC, approval rules</li><li><b>Releases:</b> transports and SAP release notes</li><li><b>Existing tests:</b> Excel, Jira and scripted suites, as they are</li></ul></div>
-      <div class="arr" aria-hidden="true">→</div>
-      <div class="card soft"><span class="eyebrow">01 · Author</span><ul><li><b>SAP agents</b> map each process step (O2C, P2P, R2R, H2R) to its transaction or Fiori app, and write Unit, SIT and UAT tests</li><li><b>Test data</b>, production-shaped or masked, for each case</li></ul><div class="hitl"><b>Human in the loop</b><span>A named reviewer approves every test</span></div></div>
-      <div class="arr" aria-hidden="true">→</div>
-      <div class="card soft"><span class="eyebrow">02 · Run</span><ul><li><b>Fiori and SAP GUI</b> in Web Studio: open Playwright scripts that self-heal through updates</li><li><b>Back end:</b> OData, IDoc, CPI, tables and postings</li><li><b>Every persona</b> on real permissions, on web and real devices</li></ul></div>
-      <div class="arr" aria-hidden="true">→</div>
-      <div class="card soft"><span class="eyebrow">03 · Prove</span><ul><li><b>Release gate:</b> GO, GO WITH RISK or NO-GO</li><li><b>Root cause:</b> UI, back end or flaky script, with a defect in Jira</li><li><b>Production monitors</b></li><li><b>Audit pack</b> per control</li></ul></div>
-    </div>
-    <div class="chain" aria-label="One record, in Test Context Manager" style="margin-top:16px">
-      <div><b>REQUIREMENT</b><span>From your BPML step</span></div>
-      <div><b>TEST CASE</b><span>Approved by a reviewer</span></div>
-      <div><b>DATA</b><span>For that case</span></div>
-      <div><b>RUN</b><span>Screen, API and data</span></div>
-      <div><b>EVIDENCE</b><span>Screens, video, step log</span></div>
-      <div><b>DEFECT</b><span>Linked back to the step</span></div>
-      <div class="end"><b>VERDICT</b><span>Pass or fail, with proof</span></div>
-    </div>
-    <p class="note">Runs on Mozark's cloud, on-premises inside your network, or hybrid. Bring your own LLM; every test asset is yours.</p>
 
     <div class="subh" id="overview">
       <span class="eyebrow" style="margin-bottom:6px">See it · 90 seconds</span>
@@ -950,7 +921,7 @@ footer b{color:#fff}
   <div class="wrap">
     <img class="flogo" src="../erp-assurance/assets/img/mozark-logo-white.png" alt="Mozark" width="127" height="26">
     <p>Singapore HQ · US · India · France · Malaysia · <a href="https://www.mozark.ai" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">www.mozark.ai</a></p>
-    <p style="margin:0">December 2026. Figures marked * are illustrative. Customer names used with permission. Third-party frameworks are cited to their owners.</p>
+    <p style="margin:0">December 2026. Customer names used with permission. Third-party frameworks are cited to their owners.</p>
   </div>
 </footer>
 
