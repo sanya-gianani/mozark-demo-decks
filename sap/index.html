@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mozark for SAP · Change assurance and automated testing</title>
+<link rel="icon" href="../erp-assurance/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../erp-assurance/favicon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAJ00lEQVR4AexYC3BU1Rn+zt1sHkAAg0Be5gU0uxaIFhEREatDGKiNSmEKtFQqZYqd6YzgMDANVTqlOgMUaGmxYNPaynQsBQIoApYOoBYzI6K8solIdjcgiZIYloSQJdl7/M+9iSS5z30kAwNn7n/uuf/5H9//3XPvPbsSbvF2m4BbfAHg9gq4vQJucQZ68RHgDCP8eXCfnYZ870Lk+4rhqvqdIvlVxYrO7Zum2IBse+nG9CwB3/amKoW5vLvg8tUhTj4LSHvozfMKJL4SjP1KEYmtVHTgexQbl78OwkcQJWL0IBk9Q4Cregpc/jchs3NKYQxFYEixXQfjKWRfBAmvQMRw+d4iQqbY9g/DMLYEuP2T4fYdBQvtA5MfB3hcGFgMTCkG498jQvbBRbFHUA4Dy0jUsSHA7UsjcNup4P0kYyIBYsuH8TGI4/uVXCKnLSdzo+gJyK8qAsdJMD6dimfm6WIxSy9IkUvkdPm/H23E6AhweV8Ek0qp+EHRAgnbn3HKyXfSu+HFsH07OURIAJdoGW6m53IFFR9hjE4oIh0ywsGwQsECGiP8Fhn4fP8mKnxBOOkYZWIOekK4iZeY69MGOGQTI50pxhfAVf0XnRlLFcGytOlq4PL+hr7hP+uqNLmiooq+lYwNhan4U+FQzLi7v75xQgiDnjuD7D8cR+b6E3COr9e3M9IymUggbEbz7frup/AIcH/2FMCWI4yWneLE1OH94JAYJMbwWG5fuAYnoHvrM+ULJI9spKeKIS5RRurcaqAvrYbuhqbXhM3tfdLUpNukfQIyzmTS2iyhpW/fh5Jl9HNS3/VIT9ZuDxLSWroYOZwcbEiwi87yQrwTOCuBgtXSWjGwX0xy/EbyuIMkvINpzRndZ61WR8N0dFYqxlOgYrWyVObtEeD20U5Mjvqbq2TsjY4RVoHZRi4bBNDGQ+Yv24h1g5kIzITdApU1Afm+IkgYhZuvjaKf3EVWsK0JkNgvrYLcsPM2sJsTkFuVDc6/G02B5gksIjNuYWAxLbDnXcgyszLHl8im0wvb1CZzoBNjM5J0ZVxmEh7JSjLLbzqX8ngNnA/V6cuEOrC0q6b+Cva44A/MjEyLA5emGjrTzXkiPxnFD96JZwoG6sq80QOR0T9eE+Jam3arGwpqoYiNUcbT1dCVedXIWuFB3AP1mvhdFBKMayBDbVZSqgf9EQE+Xh1re4eToTCvr3bCQsM5R3nDNY3V1TP9NDorBSP0g5+oAehmGNsyqkHUom9BIfQnMOyci3Z9hqhoV0srzMDXRH20tgX1l1sVi2fnJOPRCYnKuLUsBS016lhR2OyYw7R6KDWIWqDfjAlgbW59F1Xbdk1G2XmLZ1A1/aY/WtOCvx8PAII9ANMfS0Lh+PZ3REhC7brhuOIX1xZFka9ykFnd/iGA1Y7RpBZjAuKku2DWqIh/ngxg47EGlFY2ovRTY3mjPIAX3r+IkmNfgcuEmuKmpjswcUwSZhb2Aev4udAQj4srXaheOwI129NRuzvVWHamofr3w3HtwFCKZnGY1GJMAPhgi7DK9Ela0u+cbcI7nxnLYV8zLl6mX3ZEmnAamubA2xuGICGeIS/Tia2r74Szb8dtZJA9/RHcl4qWN9ONZU8a5Er6ad3hJgIbinEtJgRIfQzjRTghnvm9m4fA+3YG7nVf/0k8o7Afag9kYseGwZgySTwCESbQcVNVxrWYEKC6xrL3XWiDx9uK+oaQJuz5WpqrakVNvXZOYxxDhQkBcnMM8yih9h66isUvNyBn2ud46/AVRSe6VX8LoGB6DYrXXcKJU9pPpLCJToxrMSGA1VkljXO0YVleNf46sgIlJvJH9xnMSP0SYOoGKET/fcxYWodAUwifVASxdE3DN99yZ2ITFkx6HRvnLsGrP33OUDY9vRjzH/4XxbSzYoxrMSZAks/BrHFg970e/HqEH7MzLmKWiczPqsU/CipxZNxx3OFU73DwMsf7x1qw+9D1hTYy6xTKV0zA2h++gLnjt2HW2F2GMmdcKdbPKsbKp1aZoVTnTGoxJiCECtVbv09JDGLSILpz+tO62oIBTdh6jwhL7JHF5m1N2P4/lYD4pEbs/MWPkNr/Ms3YP+aMo1WghjN2MqnFmIDKrzwUUUVHg+5HoDUOwTZHd7Xl9YMplzB2gFrk7gNXceK0uit85oHtGBpm8SLZl42W+4BmqLUIc40YE4D7WsFZmcajXRGSHVhSmYtWO49gu496Yrh/QKM67NR/J/tEpyt7w8vN8Vi09SWY7gSVGqgW6DcTAhSHvUpv0JWcT8ddh8fhobICTNSRR8pG4936gRrvBEm7ZhPitP8Av/b/2Zi0phQPr9mpkYmrdyO7+CN88On9mvjdFKY1mBPQzHbQKlBf3d2idlw2tsbj40B/HNORDwMDsKN2UIdp2OeSI7NwrOoefFxVoJFPvKPQFjT8rabm4kyGqEG90u3NCajOrqLv03u6nr2itLXPNUHC34NSg7GJOQGKH9ugnG7Kzhq7NQEV2aWQmfgi3FwUcFYOgd0CtTUBYvsmodgizo03zbAcAjvMmw0CKIAnp5T+H9xPo5vj4NJ+CMw20NojQAQKOn8ODnUHI65tSohrX2R6WwdZ1kIJhbS+lmk5C6BFXmhp126gzdo+oTl50/204RAkaD/iGuPrig8CyZA7fUg5jY800B8Z102UUZn3PuXc0V1qTkD5F3kdl/bOHByML4Qv12fPAbBPgIjoyX2DSFgthnbF09gPz54eAX9zIs6TLPIMw4eXBmjcNx36Mf58cD7qmvri1IXhmLnpdYSCYf4nw7AaAqMmurEiPAJEHE/OMsjSFjG0JQzYciEVd787Fvkkr9LukUjUunIHlv1nOXKXnML43/4XZWfGam3MNAKTwGZmozMXPgG0xlCZNY8+jfZJEImJCN3CxVxnsWvX2UdmWxRMAltnvY1xBASIqCyEyuyf0GgVvRjDeieQT+wOTtmBVSoWwhRB5AgJEJkYp+dtKd3V2QQjIDS9KhwBMMxWMERw5zuwRkFAewhP7r8R5AXgbF+7pudPIpfIKXJHmS16AgQAb54fFTlTIeNJIqIcPdbYaSWHyCVyxiBPbAjoAFKZu4v236MANp2IOEhCX31E18RPWs4OQsT0vDYaIgdi12JLgIKLyfDQ1rki51G08GFEwvMAO0ByBbYbI1vy4ex5JYaIJWJiRfSEdsPQAwR0yiB2ZBU5a4mQyfBkD8S10CjIfCZZLAbnLwHSekWUMRYrc8JG2HpyJtNjtTacXR3FDfuQwvaI2IG14ezwU6jM2wZP7jpU5BUTKYsUUcakE3PCBmQbcZ7wHHuRgPCA9Zb1bQJ6i+kbNc/tFXCj3hm7uKK1+xoAAP//dL/B8gAAAAZJREFUAwAsZYCuGHdkhwAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="../erp-assurance/assets/img/favicon.png">
+<meta name="description" content="Mozark for SAP: tests written from your BPML and design documents, run on Fiori, checked on screen and in the back end, with evidence. Watch it live on SAP S/4HANA.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(../erp-assurance/assets/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(../erp-assurance/assets/fonts/poppins-500.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(../erp-assurance/assets/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(../erp-assurance/assets/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:800;font-display:swap;src:url(../erp-assurance/assets/fonts/poppins-800.woff2) format("woff2")}
+:root{
+  --navy:#0b1f3a;--navy2:#13294b;--ink:#0b1f3a;--mute:#4d5d73;--line:#d9e0ea;--soft:#f3f6fa;--bg:#fff;
+  --azure:#2f80ed;--jade:#12a27f;--cyc:#d6336c;--lav:#7b6be6;--y:#ffd84a;
+  --azure-s:#e8f1fd;--jade-s:#e3f6f0;--cyc-s:#fbe8ef;--lav-s:#efedfc;--y-s:#fff7d6;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{line-height:1.12;margin:0 0 .45em;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.8vw,42px);font-weight:800}
+h3{font-size:20px}h4{font-size:16px;font-weight:600}
+p{margin:0 0 .9em}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+main>section{padding:80px 0;border-top:1px solid var(--line)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;color:var(--mute)}
+.lead{font-size:18px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}main>section{padding:56px 0}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card.soft{background:var(--soft);border-color:transparent}
+.card h3{margin-bottom:.35em}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+ul.t{margin:0 0 1em;padding-left:1.1em}ul.t li{margin:.3em 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap;vertical-align:middle}
+.live{background:#d9f5e5;color:#0b4d2b}.soon{background:var(--y);color:var(--navy)}.dev{background:#e7ebf1;color:#3a4754}.part{background:#fde9c8;color:#6b3f00}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;text-decoration:none;padding:11px 18px;border-radius:10px;border:1.5px solid var(--navy);color:var(--navy);background:transparent;margin:4px 8px 4px 0;cursor:pointer}
+.btn.main{background:var(--navy);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+:focus-visible{outline:3px solid var(--azure);outline-offset:2px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em;background:var(--soft)}
+td b{font-weight:600}
+
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:30px;width:auto;display:block}
+.flogo{height:26px;width:auto;display:block;margin-bottom:10px}
+.for{font-size:13px;color:var(--mute);border-left:1px solid var(--line);padding-left:14px;white-space:nowrap}
+.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{font-size:14px;font-weight:500;text-decoration:none;padding:7px 11px;border-radius:8px;white-space:nowrap;color:var(--mute)}
+.top nav a:hover,.top nav a.on{background:var(--soft);color:var(--navy)}
+@media(max-width:760px){.for,.top nav{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;border-top:0;padding:96px 0 84px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(47,128,237,.55),rgba(123,107,230,.25) 45%,transparent 70%);pointer-events:none}
+.hero .eyebrow{color:#9fb6d6}
+.hero h1{max-width:17ch;position:relative;z-index:1}
+.hero .lead{color:#c9d6e8;font-size:19px;position:relative;z-index:1}
+.hero .lead b{color:#fff;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);border-radius:14px;overflow:hidden;margin-top:44px;position:relative;z-index:1}
+.stats div{background:var(--navy2);padding:20px}
+.stats strong{display:block;font-size:34px;font-weight:800;line-height:1.1;color:var(--y)}
+.stats span{font-size:13.5px;color:#c9d6e8;display:block;margin-top:6px}
+.stats small{font-size:11.5px;color:#8ea4c3;display:block;margin-top:6px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.stats strong{font-size:25px}.stats div{padding:16px}}
+.conf{font-size:12.5px;color:#8ea4c3;margin-top:26px;position:relative;z-index:1}
+
+/* question band */
+.q{font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.3;max-width:30ch;margin:0}
+.q em{font-style:normal;background:linear-gradient(transparent 62%,var(--y) 62%)}
+
+/* pillar cards */
+.pill{border-radius:16px;padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:10px;border:1px solid transparent;transition:transform .15s}
+.pill:hover{transform:translateY(-3px)}
+.pill .go{text-decoration:none}
+.pill .sits{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.pill .sits span{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.pill .sits a{display:block;background:#fff;border-radius:10px;padding:9px 12px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;line-height:1.3;border:1px solid transparent}
+.pill .sits a small{display:block;font-size:11.5px;font-weight:600;color:var(--mute);letter-spacing:.05em;text-transform:uppercase}
+.pill .sits a:hover{border-color:currentColor}
+.scen .roles{width:100%;margin:6px 0 10px;font-size:13.5px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.scen .roles th{font-size:12px}
+.scen .roles td{width:50%;padding:9px 10px}
+.scen .roles td:first-child{background:#fffbea}
+.scen .roles ul{margin:0;padding-left:16px;display:flex;flex-direction:column;gap:3px;font-size:13.5px}
+.pill .n{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.pill h3{font-size:22px;margin:0}
+.pill p{margin:0;color:var(--mute);font-size:15px}
+.opener{padding-top:72px}
+.opener h1{font-size:clamp(38px,5.4vw,64px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 16px}
+.opener .conf{font-size:13px;color:var(--mute);margin-top:22px}
+.pill .diff{color:var(--ink);font-weight:600;font-size:16px;line-height:1.4}
+.pill ul{margin:0;padding-left:18px;color:var(--mute);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.pill ul b{color:var(--ink);font-weight:600}
+.pill .qs{list-style:none;margin:2px 0 4px;padding:0 0 0 12px;border-left:3px solid var(--y);display:flex;flex-direction:column;gap:4px}
+.pill .qs li{color:var(--ink);font-weight:600;font-size:15.5px;line-height:1.35}
+.erpprop .stg ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;color:var(--ink);display:flex;flex-direction:column;gap:3px}
+.erpprop{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.1fr);gap:14px;align-items:center;margin:0 0 34px}
+.erpprop .stages{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px;gap:8px;align-items:stretch;align-self:center}
+.erpprop .stg{background:#fff;border:1.5px solid var(--jade);border-radius:14px;padding:18px}
+.erpprop .stg h4{margin:4px 0 8px}
+.erpprop .stg p{font-size:14px;color:var(--mute);margin:0}
+.erpprop .arr{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--jade);font-weight:700}
+.erpprop .caps{display:flex;flex-direction:column;gap:6px}
+.erpprop .caps a,.erpprop .caps div{display:block;background:var(--soft);border-radius:10px;padding:8px 12px;text-decoration:none;color:inherit}
+.erpprop .caps a:hover{background:#fff;outline:1.5px solid var(--jade)}
+.erpprop .caps b{display:block;font-size:14px}
+.erpprop .caps small{font-size:12.5px;color:var(--mute)}
+@media(max-width:1000px){.erpprop{grid-template-columns:1fr}.erpprop .stages{grid-template-columns:1fr}.erpprop .arr{transform:rotate(90deg);height:22px}}
+.scens{align-items:stretch}
+.scen{scroll-margin-top:90px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.scen h3{margin:4px 0 8px}
+.scen .who{font-size:14.5px;color:var(--mute)}
+.scen .qt{font-size:17px;font-weight:600;border-left:3px solid var(--y);padding:4px 0 4px 12px;margin:4px 0 14px}
+.scen h5{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);margin:10px 0 6px}
+.scen p{font-size:14.5px}
+.scen ol,.scen ul{margin:0 0 6px;padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.scen .runs{list-style:none;padding-left:0}
+.scen .out{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+.kpis .src{display:block;font-size:11.5px;color:var(--mute);opacity:.8;margin-top:6px}
+.atabs,.dtabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.atabs button,.dtabs button{font:inherit;font-weight:600;font-size:14.5px;padding:9px 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.atabs button[aria-selected=true],.dtabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.pill .go{margin-top:auto;font-weight:600;font-size:14px}
+.p1{background:var(--azure-s)}.p1 .n,.p1 .go{color:var(--azure)}
+.p2{background:var(--cyc-s)}.p2 .n,.p2 .go{color:var(--cyc)}
+.p3{background:var(--jade-s)}.p3 .n,.p3 .go{color:#0c7a5f}
+
+/* pillar sections */
+.ph{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:34px}
+@media(max-width:900px){.ph{grid-template-columns:1fr;gap:10px}}
+.accent{height:6px;width:64px;border-radius:3px;margin-bottom:18px}
+#gov .accent{background:var(--azure)}#sec .accent{background:var(--cyc)}#erp .accent{background:var(--jade)}#platform .accent{background:var(--lav)}#partner .accent{background:var(--y)}
+.pq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:34px}
+.pq>div{padding:22px;border-right:1px solid var(--line)}
+.pq>div:last-child{border-right:0}
+.pq h4{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);margin-bottom:10px}
+.pq p{font-size:15px;margin:0}
+@media(max-width:900px){.pq{grid-template-columns:1fr}.pq>div{border-right:0;border-bottom:1px solid var(--line)}.pq>div:last-child{border-bottom:0}}
+.subh{margin:46px 0 16px}
+.subh h3{font-size:22px}
+
+/* flow steps */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:s}
+.flow .st{background:var(--soft);border-radius:12px;padding:16px;position:relative}
+.flow .st b{display:block;font-size:12px;color:var(--azure);font-weight:700;margin-bottom:4px}
+.flow .st h4{font-size:15px;margin:0 0 6px}
+.flow .st p{font-size:13px;color:var(--mute);margin:0 0 10px}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.flow{grid-template-columns:1fr 1fr}}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.kpis div{background:var(--soft);border-radius:12px;padding:14px}
+.kpis strong{display:block;font-size:26px;font-weight:800;line-height:1.1}
+.kpis span{font-size:13px;color:var(--mute)}
+@media(max-width:620px){.kpis{grid-template-columns:1fr 1fr}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:#fff}
+
+.tier{display:flex;gap:6px;margin:10px 0}
+.tier span{flex:1;text-align:center;font-weight:700;font-size:13px;padding:8px 0;border-radius:8px}
+
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:10px 0}
+.chain div{flex:1 1 120px;padding:14px;border:1px solid var(--line);margin:-1px 0 0 -1px;background:#fff}
+.chain div b{display:block;font-size:12px;letter-spacing:.06em;color:var(--lav)}
+.chain div span{font-size:13.5px}
+.chain div.end{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chain div.end b{color:var(--y)}
+
+/* video */
+.player{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:900px){.player{grid-template-columns:1fr}}
+.player video{width:100%;border-radius:12px;background:#000;aspect-ratio:16/9;display:block}
+.vcap{margin-top:10px}
+.vcap h4{margin:0 0 4px}
+.vcap p{font-size:14px;color:var(--mute);margin:0}
+.plist{display:flex;flex-direction:column;gap:6px;max-height:520px;overflow:auto;padding-right:4px}
+.plist button{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:var(--soft);border:1.5px solid transparent;border-radius:10px;padding:6px;font:inherit;color:inherit;cursor:pointer}
+.plist button img{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;display:block}
+.plist button b{display:block;font-size:13.5px;font-weight:600;line-height:1.3}
+.plist button small{font-size:12px;color:var(--mute)}
+.plist button[aria-current=true]{border-color:var(--jade);background:#fff}
+.pf{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:4px}
+.pf.ok{background:#d9f5e5;color:#0b4d2b}.pf.no{background:var(--cyc-s);color:#9b1c4b}
+
+/* agent registry */
+.reg{margin:40px 0 10px}
+.reg .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.reg .two .card h4{margin:0 0 6px}
+.reg .why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 22px}
+.reg .why div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.reg .why b{display:block;margin-bottom:4px}
+.reg .why p{font-size:14px;color:var(--mute);margin:0}
+.regx th:first-child,.regx td:first-child{font-weight:600;color:var(--ink);background:var(--soft);white-space:nowrap}
+.regx td{font-size:13.5px}
+@media(max-width:900px){.reg .two,.reg .why{grid-template-columns:1fr}}
+
+/* partner */
+.split td:first-child{width:22%}
+.split td:nth-child(2){background:#fffbea}
+.offer{background:var(--navy);color:#fff;border-radius:18px;padding:34px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center}
+.offer .lead{color:#c9d6e8}
+.offer h3{font-size:26px}
+.offer .btn{border-color:#fff;color:#fff}.offer .btn.main{background:var(--y);border-color:var(--y);color:var(--navy)}
+@media(max-width:900px){.offer{grid-template-columns:1fr}}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.days span{background:rgba(255,255,255,.1);border-radius:6px;padding:8px 4px;text-align:center;font-size:12px;color:#c9d6e8}
+.days span b{display:block;color:var(--y);font-size:15px}
+
+/* logos */
+.logos{display:flex;flex-wrap:wrap;gap:10px}
+.logos span{font-weight:600;font-size:15px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+
+/* library */
+.lib{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.lib{grid-template-columns:1fr 1fr}}@media(max-width:620px){.lib{grid-template-columns:1fr}}
+.lib .card{display:flex;flex-direction:column}
+.lib .card .k{font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.lib .card h4{font-size:17px}
+.lib .card p{font-size:14px;color:var(--mute)}
+.lib .card .btn{margin-top:auto;align-self:flex-start;font-size:14px;padding:8px 14px}
+.cover{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start}
+.cover img{width:100%;border-radius:8px;box-shadow:0 6px 24px rgba(11,31,58,.18)}
+@media(max-width:620px){.cover{grid-template-columns:1fr}.cover img{max-width:180px}}
+
+details.dd{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:#fff}
+details.dd summary{cursor:pointer;padding:14px 18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+details.dd summary::-webkit-details-marker{display:none}
+details.dd summary:after{content:"+";font-size:20px;line-height:1;color:var(--mute)}
+details.dd[open] summary:after{content:"–"}
+details.dd>div{padding:0 18px 16px}
+
+.steps5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:12px}
+@media(max-width:1100px){.steps5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.steps5{grid-template-columns:1fr}}
+.s5{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column}
+.s5.last{background:var(--navy);color:#fff;border-color:var(--navy)}
+.s5 b{font-size:15.5px;font-weight:700;margin-top:8px}
+.s5 small{font-size:12.5px;color:var(--mute)}.s5.last small{color:#9fb6d6}
+.s5 p{font-size:13.5px;margin:8px 0 10px}
+.ph5{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:99px;background:var(--cyc-s);color:#9b1c4b}
+.ph5.v{background:var(--lav-s);color:#4b3db8}.ph5.a{background:var(--y);color:var(--navy)}
+.io{margin-top:auto;display:grid;gap:8px}
+.io h5{margin:0 0 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}.s5.last .io h5{color:#9fb6d6}
+.io ul{margin:0;padding-left:1.05em;font-size:13px}.io li{margin:2px 0}
+.trio .card{position:relative;display:flex;flex-direction:column}
+.trio .card p{font-size:15px;color:var(--mute)}
+.trio .card .btn{margin-top:auto;align-self:flex-start}
+.trio .num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--y);font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+.entpath{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:26px;margin:0 0 50px}
+.ptabs{display:flex;gap:6px;margin:14px 0 16px}
+.ptabs button{font:inherit;font-size:14px;font-weight:600;padding:9px 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.ptabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.journey{list-style:none;margin:0;padding:0;counter-reset:j}
+.journey li{counter-increment:j;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.journey li:before{content:counter(j);width:34px;height:34px;border-radius:50%;background:var(--azure-s);color:var(--azure);font-weight:800;display:flex;align-items:center;justify-content:center}
+.journey h4{margin:0 0 2px}.journey p{margin:0;font-size:14.5px;color:var(--mute)}
+.acts2{display:flex;flex-wrap:wrap;justify-content:flex-end}
+.acts2 .btn{font-size:14px;padding:8px 14px}
+@media(max-width:900px){.journey li{grid-template-columns:44px minmax(0,1fr)}.acts2{grid-column:2;justify-content:flex-start}}
+code.mcp{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;word-break:break-all}
+#toolcards .card{display:flex;flex-direction:column}
+#toolcards .card p{font-size:14px;color:var(--mute)}
+#toolcards .try{font-size:13px;background:var(--soft);border-left:3px solid var(--y);padding:8px 10px;margin:0 0 12px;border-radius:0 8px 8px 0}
+#toolcards .links{margin-top:auto;display:flex;gap:14px;font-size:14px;font-weight:600}
+.plinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px;font-weight:600}
+footer{background:var(--navy);color:#c9d6e8;padding:44px 0;font-size:14px}
+footer b{color:#fff}
+@media print{.top,.plist,video{display:none}.hero{background:#fff;color:var(--ink)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<style>
+#hubx{--bg:#ffffff;--ink:#0b1f3a;--soft:#f3f6fa;--line:#d9e0ea;--mute:#4d5d73;--slate:#3a4754;--y:#ffd84a;--yi:#0b1f3a;color:var(--ink)}
+#hubx p{max-width:none}
+#hubx .hubsec{padding:0;border:0}
+#hubx h1,#hubx h2,#hubx h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+#hubx h2{font-size:clamp(28px,4vw,40px)}
+#hubx h3{font-size:19px;font-weight:700}
+#hubx p{margin:0 0 .8em}
+#hubx a{color:inherit}
+#hubx .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+#hubx .hubsec{padding:64px 0;border-top:1px solid var(--line)}
+#hubx .lead{color:var(--mute);font-size:17px}
+#hubx button{font:inherit;color:inherit;cursor:pointer}
+#hubx :focus-visible{outline:3px solid var(--y);outline-offset:2px}
+#hubx .tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;border:1px solid var(--line)}
+#hubx .live{background:#d9f5e5;color:#0b4d2b;border-color:transparent}
+#hubx .soon{background:var(--y);color:var(--yi);border-color:transparent}
+#hubx .dev{background:var(--soft);color:var(--slate)}
+#hubx .note{font-size:13px;color:var(--mute)}
+#hubx .scroll{overflow-x:auto}
+#hubx .scroll a{flex:none}
+#hubx .abx{background:var(--bg);border-radius:8px;padding:24px;margin-top:16px;border:2px solid var(--ink)}
+#hubx .abx h3{font-size:22px}
+#hubx .abg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.1fr);gap:22px;margin-top:14px}
+#hubx .abd h4{margin:0 0 8px;font-size:15px;display:flex;justify-content:space-between}
+#hubx .abd h4 b{background:var(--ink);color:var(--bg);border-radius:4px;padding:0 8px}
+#hubx .abr{margin-bottom:10px}
+#hubx .abr span{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+#hubx .abr span small{color:var(--mute);font-weight:500}
+#hubx .abr .seg{margin:0}
+#hubx .abr .seg button{min-width:44px}
+#hubx .abo{background:var(--soft);border-radius:8px;padding:16px;align-self:start}
+#hubx .abo .sc{font-size:44px;font-weight:800;line-height:1}
+#hubx .abo .sc small{font-size:16px;color:var(--mute)}
+#hubx .abt{display:inline-block;margin:10px 0 6px;padding:6px 12px;border-radius:6px;font-weight:800;font-size:17px}
+#hubx .abt.t1{background:#d9f5e5;color:#0b4d2b}
+#hubx .abt.t2{background:var(--y);color:var(--yi)}
+#hubx .abt.t3{background:#f3d2c1;color:#9a3412}
+#hubx .abt.t4{background:#9a3412;color:#fff}
+#hubx .abo p{font-size:14px;margin:0 0 8px}
+#hubx .abov{border-left:3px solid #c2410c;padding-left:8px}
+#hubx .abl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:10px;font-size:12px;text-align:center}
+#hubx .abl div{padding:4px;border-radius:4px;background:var(--bg);color:var(--mute)}
+#hubx .abl div.on{background:var(--ink);color:var(--bg);font-weight:700}
+#hubx .trg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;margin-top:14px}
+#hubx .trr{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+#hubx .trr small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+#hubx .trr .seg{margin:0}
+#hubx .trr .seg button{min-width:36px}
+#hubx .trn{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+#hubx .trn label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:4px;max-width:11em}
+#hubx .trn input{width:6em;min-height:38px;border:1px solid var(--line);border-radius:6px;padding:0 8px;background:var(--bg);color:var(--ink);font:inherit}
+#hubx .trv{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr) 4.5em;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+#hubx .trv small{display:block;color:var(--mute);font-size:11px}
+#hubx .trv b{text-align:right}
+#hubx .trb{height:10px;background:var(--bg);border-radius:3px;overflow:hidden}
+#hubx .trb i{display:block;height:100%;background:var(--ink)}
+#hubx .abo h4{margin:14px 0 4px;font-size:14px}
+@media(max-width:900px){#hubx .trg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#hubx .trr{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){#hubx .abg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){#hubx .abg{grid-template-columns:minmax(0,1fr)}
+#hubx .abx{padding:16px}}
+#hubx nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+#hubx nav .wrap{display:flex;gap:18px;align-items:center;height:60px}
+#hubx nav b{font-size:18px;font-weight:800;flex:none}
+#hubx nav .scroll{display:flex;gap:16px;font-size:14px;font-weight:500;scrollbar-width:none}
+#hubx nav .scroll a{text-decoration:none;color:var(--mute);padding:8px 0}
+#hubx nav .scroll a:hover{color:var(--ink)}
+@media(max-width:900px){#hubx nav{position:static}}
+#hubx .hero{padding:48px 0 56px;border:0}
+#hubx .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+#hubx .hero h1{font-size:clamp(36px,5.2vw,52px)}
+#hubx .hero .fig{display:inline-block;background:var(--y);color:var(--yi);padding:14px 18px;margin:8px 0 18px}
+#hubx .hero .fig strong{display:block;font-size:34px;line-height:1}
+#hubx .hero .fig span{font-size:14px;font-weight:500}
+#hubx .grid{display:grid;grid-template-columns:7em repeat(3,minmax(0,1fr));gap:8px}
+#hubx .grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#hubx .g3 .cell{min-height:190px}
+#hubx .g3 .cell b{font-size:18px}
+#hubx .g3 .cell small{font-size:14px}
+#hubx .grid .h{font-weight:800;font-size:15px;padding:6px 4px;align-self:end}
+#hubx .grid .r{font-weight:700;font-size:14px;color:var(--mute);align-self:center}
+#hubx .cell{background:var(--soft);border:2px solid transparent;border-radius:6px;padding:12px;text-align:left;display:flex;flex-direction:column;gap:6px;min-height:118px}
+#hubx .cell:hover,#hubx .cell.on{border-color:var(--ink)}
+#hubx .cell b{font-size:14px}
+#hubx .cell small{font-size:13px;color:var(--mute);line-height:1.35}
+#hubx .seg{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+#hubx .seg button{font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:99px;background:var(--bg);min-height:32px}
+#hubx .seg button.on,#hubx .seg button:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:900px){#hubx .hero .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){#hubx .grid,#hubx .grid.g3{grid-template-columns:minmax(0,1fr)}
+#hubx .grid .r{grid-column:1/-1}
+#hubx .grid .corner{display:none}
+#hubx .cell{min-height:0}}
+#hubx #mypath{display:none;padding:40px 0;background:var(--bg)}
+#hubx #mypath.show{display:block}
+#hubx .tabs{display:flex;gap:0;margin-bottom:18px;border:2px solid var(--ink);border-radius:99px;width:max-content;max-width:100%;overflow:hidden}
+#hubx .tabs button{border:0;background:var(--bg);padding:10px 20px;font-weight:700;font-size:15px;min-height:44px}
+#hubx .tabs button.on{background:var(--ink);color:var(--bg)}
+#hubx .tog{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:0 0 12px;font-size:13px}
+#hubx .tog span,#hubx .tog a{padding:6px 12px;text-decoration:none}
+#hubx .tog .on{background:var(--y);color:var(--yi);font-weight:700}
+#hubx .jr{display:grid;gap:12px;margin-top:18px;counter-reset:j}
+#hubx .js{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;border:1px solid var(--line);border-radius:8px;padding:16px}
+#hubx .js::before{counter-increment:j;content:counter(j);width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800}
+#hubx .js.hl{border:2px solid var(--ink);box-shadow:0 0 0 3px var(--y)}
+#hubx .js h3{margin:0 0 4px}
+#hubx .js p{margin:0 0 8px;color:var(--mute);font-size:15px}
+#hubx .js ul{margin:4px 0 8px;padding-left:18px;font-size:14px}
+#hubx .js .acts{margin-top:8px}
+#hubx .js .btn{min-height:40px}
+#hubx .jimg{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}
+#hubx .jimg img{width:100%;border:1px solid var(--line);border-radius:4px}
+@media(max-width:560px){#hubx .jimg{grid-template-columns:1fr}
+#hubx .jimg img{max-width:160px}}
+#hubx #flow{background:var(--soft)}
+#hubx .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 24px}
+#hubx .bar span{font-weight:700;font-size:14px;margin-right:4px}
+#hubx .chip{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:8px 14px;font-size:14px;min-height:40px}
+#hubx .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#hubx .flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:s}
+#hubx .box{position:relative;background:var(--bg);border:2px solid var(--line);border-radius:8px;padding:16px 14px;text-align:left;display:flex;flex-direction:column;gap:8px;min-height:190px;transition:opacity .2s,border-color .2s}
+#hubx .box:hover{border-color:var(--ink)}
+#hubx .box .n{font-size:13px;font-weight:700;color:var(--mute)}
+#hubx .box h3{margin:0;font-size:17px}
+#hubx .box p{font-size:14px;color:var(--mute);margin:0;line-height:1.4}
+#hubx .box .tag{margin-top:auto;align-self:flex-start}
+#hubx .box.hi{border-color:var(--ink);box-shadow:0 0 0 3px var(--y)}
+#hubx .box.dim{opacity:.38}
+#hubx .loops{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:10px}
+#hubx .loop{border:2px dashed var(--line);border-radius:8px;padding:8px 12px;font-size:13px;color:var(--slate);background:var(--bg)}
+#hubx .l1{grid-column:3/6}
+#hubx .l2{grid-column:2/7}
+#hubx .crumbs{display:flex;gap:6px;margin-bottom:10px;padding-bottom:4px}
+#hubx .crumbs button,#hubx .stepnav button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:8px 14px;font-size:14px;min-height:40px}
+#hubx .crumbs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#hubx .stage{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px;min-height:280px;display:flex;justify-content:center;align-items:center;overflow-x:auto}
+#hubx .stage svg{max-width:100%;height:auto}
+#hubx .stage g[data-go]:hover{opacity:.8}
+#hubx .sub{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px;font-size:14px;font-weight:700}
+#hubx .sub button.on{background:var(--y);color:var(--yi);border-color:var(--y)}
+#hubx .stepnav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px}
+#hubx .dt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:24px;background:var(--bg);border-radius:8px;padding:24px}
+#hubx .dt h2{font-size:30px}
+#hubx .dt h4{margin:20px 0 6px;font-size:15px}
+#hubx .dt ol,#hubx .dt ul{padding-left:20px;margin:0}
+@media(max-width:800px){#hubx .dt{grid-template-columns:1fr;gap:0;padding:18px}}
+#hubx .std{margin-top:22px;background:var(--bg);border-left:6px solid var(--y);padding:14px 18px;display:none}
+#hubx .std.show{display:block}
+@media(max-width:1000px){#hubx .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+#hubx .loops{grid-template-columns:1fr}
+#hubx .l1,#hubx .l2{grid-column:auto}}
+@media(max-width:560px){#hubx .flow{grid-template-columns:minmax(0,1fr)}
+#hubx .box{min-height:0}}
+#hubx .panel{position:fixed;inset:0;z-index:50;display:none}
+#hubx .panel.open{display:block}
+#hubx .panel .shade{position:absolute;inset:0;background:rgba(10,14,18,.5)}
+#hubx .panel aside{position:absolute;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--bg);overflow-y:auto;padding:28px 24px 40px;box-shadow:-8px 0 30px rgba(0,0,0,.2)}
+#hubx .panel .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--bg);font-size:20px}
+#hubx .panel h2{font-size:30px;padding-right:50px}
+#hubx .panel h4{margin:22px 0 6px;font-size:15px}
+#hubx .panel ol,#hubx .panel ul{padding-left:20px;margin:0}
+#hubx .panel li{margin-bottom:4px}
+#hubx .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#hubx .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;border:2px solid var(--ink);text-decoration:none;font-weight:700;font-size:14px;background:var(--bg)}
+#hubx .btn.main{background:var(--ink);color:var(--bg)}
+#hubx .fc{display:flex;flex-direction:column;align-items:center;gap:0;margin:16px 0 6px;padding:16px 10px;background:var(--soft);border-radius:8px}
+#hubx .fr{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}
+#hubx .fn{background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:8px 10px;font-size:13px;font-weight:700;text-align:center;line-height:1.3;flex:1 1 0;max-width:280px;min-width:90px}
+#hubx .fn small{display:block;font-weight:500;color:var(--mute)}
+#hubx .fn.k{background:var(--y);color:var(--yi);border-color:var(--y)}
+#hubx .fn.k small{color:var(--yi)}
+#hubx .fa{font-size:18px;line-height:1;color:var(--mute);padding:4px 0}
+#hubx .fl{margin-top:8px;font-size:13px;color:var(--slate);border:2px dashed var(--line);border-radius:6px;padding:6px 10px;text-align:center}
+#hubx .voc{background:var(--bg);border-radius:8px;padding:24px;margin-top:16px}
+#hubx .voc h3{font-size:22px}
+#hubx .voc h4{margin:18px 0 8px;font-size:15px}
+#hubx .vk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+#hubx .vk div{border-top:3px solid var(--y);padding-top:8px}
+#hubx .vk strong{display:block;font-size:28px;line-height:1.1}
+#hubx .vk span{font-size:13px;color:var(--mute)}
+#hubx .vg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+#hubx .vg1{columns:2;column-gap:28px}
+#hubx .vb{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:8px;align-items:center;font-size:13px;padding:3px 0;break-inside:avoid}
+#hubx .vl small{display:block;color:var(--mute)}
+#hubx .vt.sb::after{display:none}
+#hubx .cap{display:inline-flex;border-radius:99px;overflow:hidden;font-weight:700;font-size:14px;line-height:1;min-width:84px}
+#hubx .cap span{flex:1;padding:6px 8px;text-align:center;min-height:26px}
+#hubx .cs{background:var(--ink);color:var(--bg)}
+#hubx .cs.e{background:var(--soft);border:1px solid var(--line);border-right:0}
+#hubx .cv{background:var(--y);color:var(--yi)}
+#hubx .cv.n{background:#f3d2c1;color:#9a3412}
+#hubx .pgs{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+#hubx .pgs img{width:100%;max-width:880px;margin:0 auto;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+#hubx .capkey{font-size:13px;color:var(--mute);margin:4px 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#hubx .capkey .cap{font-size:12px;font-weight:600}
+#hubx .vc{font-weight:700;color:var(--slate)}
+#hubx .vc.n{color:#c2410c}
+#hubx .cb.mt td,#hubx .cb.mt th{text-align:center}
+#hubx .cb.mt td:first-child,#hubx .cb.mt th:first-child{text-align:left}
+#hubx .ovr td{background:var(--soft)}
+#hubx .vth{margin:8px 0 4px;padding:8px 10px;background:var(--soft);border-left:3px solid var(--y);font-size:13px}
+#hubx .vth>b{display:block;margin-bottom:4px}
+#hubx .vth div{display:flex;justify-content:space-between;gap:10px}
+#hubx .vth b.neg{color:#c2410c}
+#hubx .vt{position:relative;height:12px;background:var(--soft);border-radius:2px}
+#hubx .vt::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px solid var(--mute)}
+#hubx .vt i{position:absolute;top:0;bottom:0}
+#hubx .vt i.pos{background:var(--ink)}
+#hubx .vt i.neg{background:#c2410c}
+#hubx .vb b{text-align:right}
+@media(max-width:800px){#hubx .vk{grid-template-columns:repeat(2,minmax(0,1fr))}
+#hubx .vg{grid-template-columns:1fr;gap:0}
+#hubx .vg1{columns:1}}
+#hubx .stg{display:flex;flex-wrap:wrap;gap:6px}
+#hubx .stg span{border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px}
+#hubx .stg small{display:block;color:var(--mute)}
+#hubx .lb td,#hubx .lb th,#hubx .hm td,#hubx .hm th{padding:6px 8px;font-size:13px;text-align:right}
+#hubx .lb td:first-child,#hubx .lb th:first-child,#hubx .hm td:first-child{text-align:left}
+#hubx .lb small{color:var(--mute)}
+#hubx .hm td{text-align:center;font-weight:700}
+#hubx .hm th{font-size:12px;text-align:center}
+#hubx .fd{padding-left:20px;margin:0}
+#hubx .fd li{margin-bottom:6px;font-size:15px}
+#hubx .cb{width:100%;border-collapse:collapse}
+#hubx .cb td,#hubx .cb th{padding:8px 10px;text-align:left;font-size:14px;border-bottom:1px solid var(--line);vertical-align:top}
+#hubx .cb small{display:block;color:var(--mute);font-size:12px}
+#hubx .tg{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px}
+#hubx .tg.flag{background:#c2410c;color:#fff}
+#hubx .tg.ok{background:#d9f5e5;color:#0b4d2b}
+#hubx .tg.dev{background:var(--soft);color:var(--slate)}
+#hubx .cb td.bk{background:var(--soft);vertical-align:middle;border-left:3px solid var(--y)}
+#hubx .ctys{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
+#hubx .dd{margin-top:12px}
+#hubx .dd summary{cursor:pointer;background:var(--bg);border:2px solid var(--ink);border-radius:8px;padding:14px 18px;font-weight:700;min-height:44px}
+#hubx .dd[open] summary{border-color:var(--y)}
+#hubx .dd .voc{margin-top:8px}
+#hubx .mat{border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+#hubx .mat b{display:block;font-size:15px}
+#hubx .mat p{margin:2px 0 4px;color:var(--mute)}
+#hubx .mat a{font-weight:700}
+#hubx .cm{background:var(--soft);padding:12px 14px;border-left:4px solid var(--y);font-size:14px}
+#hubx .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:24px}
+#hubx .card{border:1px solid var(--line);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:6px}
+#hubx .card p{font-size:15px;color:var(--mute);margin:0}
+#hubx .card .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:8px;font-size:14px;font-weight:700}
+#hubx .stack3{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:20px;font-size:14px;font-weight:700}
+#hubx .stack3 i{font-style:normal;color:var(--mute)}
+#hubx .stack3 span{background:var(--soft);padding:8px 12px;border-radius:6px}
+#hubx .getin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+#hubx .getin>div{background:var(--soft);border-radius:8px;padding:14px;font-size:14px}
+#hubx .getin b{display:block;margin-bottom:4px}
+#hubx .getin p{margin:0 0 8px;color:var(--mute)}
+#hubx .getin code{display:block;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 8px;font-size:13px;overflow-wrap:anywhere}
+#hubx .try{font-size:13px;background:var(--soft);border-left:3px solid var(--y);padding:6px 10px;color:var(--slate)}
+@media(max-width:900px){#hubx .getin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#hubx .getin{grid-template-columns:1fr}}
+#hubx .pp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;border:1px solid var(--line);border-radius:8px;padding:20px;margin-top:20px}
+#hubx .pp .shots{display:flex;gap:8px;align-items:flex-start}
+#hubx .pp .shots a{flex:1 1 0;display:block}
+#hubx .pp .shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px;background:#fff}
+#hubx .pp .shots small{display:block;font-size:12px;color:var(--mute);margin-top:4px}
+#hubx .pp ul{padding-left:20px;margin:6px 0 0}
+#hubx .pp li{margin-bottom:6px;font-size:15px}
+@media(max-width:800px){#hubx .pp{grid-template-columns:1fr}}
+#hubx .two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;margin-top:24px}
+#hubx dl{margin:0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px 18px;font-size:15px}
+#hubx dt{font-weight:700}
+#hubx dd{margin:0;color:var(--mute)}
+#hubx table{border-collapse:collapse;width:100%;font-size:14px}
+#hubx th,#hubx td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+#hubx th{font-weight:700}
+#hubx .search{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);margin-bottom:14px;min-height:44px}
+@media(max-width:900px){#hubx .two{grid-template-columns:1fr}}
+@media(max-width:560px){#hubx dl{grid-template-columns:1fr;gap:2px}
+#hubx dd{margin-bottom:10px}}
+#hubx #proof{background:var(--ink);color:var(--bg)}
+#hubx #proof .lead,#hubx #proof .pm{color:color-mix(in srgb,var(--bg) 72%,transparent)}
+#hubx .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:28px 0}
+#hubx .stat{padding:18px 16px;border-top:3px solid var(--y)}
+#hubx .stat strong{display:block;font-size:clamp(30px,4vw,42px);line-height:1}
+#hubx .stat span{font-size:14px}
+#hubx .refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#hubx .refs h3{font-size:16px}
+#hubx .refs p{font-size:15px}
+@media(max-width:800px){#hubx .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+#hubx .refs{grid-template-columns:1fr}}
+#hubx .ctas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+#hubx .cta{border:2px solid var(--ink);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:8px}
+#hubx .cta.main{background:var(--y);color:var(--yi);border-color:var(--y)}
+#hubx .cta p{font-size:15px;margin:0}
+#hubx .cta .btn{margin-top:auto;align-self:flex-start}
+#hubx .cta.main .btn{border-color:var(--yi);background:var(--yi);color:#fff}
+#hubx footer{padding:28px 0;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+@media(max-width:1000px){#hubx .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#hubx .ctas{grid-template-columns:1fr}}
+#hubx #datatabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 14px;border:0!important;padding:0!important;border-radius:0!important;background:none!important;width:auto!important}
+#hubx #datatabs button{font:inherit;font-size:14px;font-weight:600;padding:9px 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+#hubx #datatabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#hubx .stage{background:#fff}
+
+/* SAP page */
+.say{font-weight:600;font-size:15.5px;line-height:1.35;color:var(--ink);padding-left:12px;border-left:3px solid var(--y);margin:2px 0 12px}
+.pains h4{margin:0 0 4px}
+.pains p:not(.say){font-size:14px;color:var(--mute);margin:0}
+#solution .stats{margin-top:26px}
+#solution .stats strong{font-size:26px}
+.arch{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr);gap:8px;align-items:stretch}
+.arch .arr{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--azure);font-weight:700}
+.arch .eyebrow{margin-bottom:4px;color:var(--azure)}
+.arch ul{margin:4px 0 0;padding-left:16px;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
+.arch b{font-weight:600}
+.hitl{margin-top:12px;background:var(--y-s);border:1px solid var(--y);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.hitl b{display:block}
+@media(max-width:1000px){.arch{grid-template-columns:1fr}.arch .arr{transform:rotate(90deg);height:22px}}
+.steps5{font-size:14.5px;padding-left:20px;margin:6px 0 0;display:flex;flex-direction:column;gap:10px}
+.agentx .card{display:flex;flex-direction:column}
+.agentx p{font-size:14px;margin:0 0 6px}
+.agentx .kpis{grid-template-columns:1fr 1fr;margin:auto 0 0;padding-top:10px}
+.agentx .kpis strong{font-size:22px}
+@media(max-width:620px){#solution .stats strong{font-size:22px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="../erp-assurance/assets/img/mozark-logo.png" alt="Mozark" width="146" height="30"></a>
+    <nav aria-label="Sections">
+      <a href="#problem">The problem</a>
+      <a href="#solution">What changes</a>
+      <a href="#how">How it works</a>
+      <a href="#agents">AI agents</a>
+      <a href="#demos">Live demos</a>
+      <a href="#platform">Platform</a>
+      <a href="#full-story">Full story</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Mozark for SAP</span>
+    <h1>SAP testing that keeps up with SAP.</h1>
+    <p class="lead" style="max-width:62ch">Moving from ECC to S/4HANA, or keeping up with SAP's own update cadence, testing is where the time goes. Mozark turns the documents you already have into <b>tested, proven SAP processes</b>: checked on screen and in the back end, before every change and after it.</p>
+    <div style="margin-top:26px;position:relative;z-index:1">
+      <a class="btn" href="#demos" style="background:#fff;border-color:#fff;color:var(--navy)">Watch it live on SAP</a>
+      <a class="btn" href="#how" style="border-color:#fff;color:#fff">See how it works</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem">
+  <div class="wrap">
+    <div class="ph">
+      <div>
+        <div class="accent" style="background:var(--cyc)"></div>
+        <span class="eyebrow">Sound familiar?</span>
+        <h2>Where SAP testing slows the programme down</h2>
+      </div>
+      <p class="lead">Most SAP teams we speak to hit the same six problems, whether they're mid-migration or running S/4HANA already.</p>
+    </div>
+    <div class="grid g3 pains">
+      <div class="card soft"><p class="say">"We're writing every test by hand."</p><h4>Authoring from scratch</h4><p>Tests are written from BPML, FSDs and WRICEF specs one by one. It takes weeks per process, and the tests always trail the design.</p></div>
+      <div class="card soft"><p class="say">"Our old test cases won't survive the move."</p><h4>Migrating test cases</h4><p>Spreadsheet suites and scripts built for ECC and SAP GUI don't carry over to S/4HANA and Fiori. Moving them costs as much as starting again.</p></div>
+      <div class="card soft"><p class="say">"Every SAP update breaks our automation."</p><h4>Brittle scripts</h4><p>On S/4HANA Cloud, SAP sets the update cadence. Screens change, scripts break, and the team rebuilds them every quarter.</p></div>
+      <div class="card soft"><p class="say">"Regression takes an army."</p><h4>Slow release cycles</h4><p>Weeks of manual re-testing per release. Teams either test everything, or guess what a transport actually touched.</p></div>
+      <div class="card soft"><p class="say">"The screen said saved."</p><h4>Passes on screen, fails underneath</h4><p>Screen-only automation passes while the posting, the approval or the stock movement never happened in the back end.</p></div>
+      <div class="card soft"><p class="say">"Audit evidence is screenshots in a spreadsheet."</p><h4>Proving the controls</h4><p>Evidence that SOX and ITGC controls work is gathered by hand, release after release.</p></div>
+    </div>
+    <p class="note" style="margin-top:14px"><b style="color:var(--ink)">Why now:</b> SAP ECC mainstream maintenance ends in 2027, and on S/4HANA Cloud, SAP sets the update cadence.</p>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution" style="background:linear-gradient(180deg,var(--jade-s),#fff 420px)">
+  <div class="wrap">
+    <div class="ph">
+      <div>
+        <div class="accent" style="background:var(--jade)"></div>
+        <span class="eyebrow">What changes with Mozark</span>
+        <h2>Your documents in. Proven SAP processes out.</h2>
+      </div>
+      <p class="lead">Mozark's SAP agents turn the BPML and design documents you already have into Unit, SIT and UAT tests. Your reviewers approve them, Mozark runs them on Fiori and checks the back end, and the same tests rerun on every transport and SAP update.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">01 · Assure before change</span><p class="say">"Will this change break a business process?"</p><p style="font-size:14px;margin:0">The tests a change affects run first, and the release gets a clear GO, GO WITH RISK or NO-GO.</p></div>
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">02 · Monitor in production</span><p class="say">"Are our core processes working right now?"</p><p style="font-size:14px;margin:0">The same scenarios run read-only in production, so breaks are caught before users call.</p></div>
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">03 · Prove for audit</span><p class="say">"Can we prove the controls work?"</p><p style="font-size:14px;margin:0">Pass or fail per SOX and ITGC control, with sealed evidence for every step.</p></div>
+    </div>
+    <div class="stats">
+      <div><strong>–65%</strong><span>test authoring effort*</span></div>
+      <div><strong>4 wks → <i style="font-style:normal;white-space:nowrap">4–5 days</i></strong><span>regression cycle per release*</span></div>
+      <div><strong>100%</strong><span>changed objects tested*</span></div>
+      <div><strong>&lt; 10 min</strong><span>from failure to root cause*</span></div>
+    </div>
+    <p class="note" style="margin-top:8px">* Illustrative.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap">
+    <div class="ph">
+      <div>
+        <div class="accent" style="background:var(--azure)"></div>
+        <span class="eyebrow">How it works</span>
+        <h2>Docs in, proof out</h2>
+      </div>
+      <p class="lead">Four steps, one record. Every test knows the document it came from, the data it used, the evidence it left and its verdict.</p>
+    </div>
+    <div class="arch">
+      <div class="card soft"><span class="eyebrow">In · what changed</span><ul><li><b>Process and design docs:</b> BPML, PDD, FSD, TSD, WRICEF</li><li><b>Controls and policies:</b> SOX, ITGC, approval rules</li><li><b>Releases:</b> transports and SAP release notes</li><li><b>Existing tests:</b> Excel, Jira and scripted suites, as they are</li></ul></div>
+      <div class="arr" aria-hidden="true">→</div>
+      <div class="card soft"><span class="eyebrow">01 · Author</span><ul><li><b>SAP agents</b> map each process step (O2C, P2P, R2R, H2R) to its transaction or Fiori app, and write Unit, SIT and UAT tests</li><li><b>Test data</b>, production-shaped or masked, for each case</li></ul><div class="hitl"><b>Human in the loop</b><span>A named reviewer approves every test</span></div></div>
+      <div class="arr" aria-hidden="true">→</div>
+      <div class="card soft"><span class="eyebrow">02 · Run</span><ul><li><b>Fiori and SAP GUI</b> in Web Studio: open Playwright scripts that self-heal through updates</li><li><b>Back end:</b> OData, IDoc, CPI, tables and postings</li><li><b>Every persona</b> on real permissions, on web and real devices</li></ul></div>
+      <div class="arr" aria-hidden="true">→</div>
+      <div class="card soft"><span class="eyebrow">03 · Prove</span><ul><li><b>Release gate:</b> GO, GO WITH RISK or NO-GO</li><li><b>Root cause:</b> UI, back end or flaky script, with a defect in Jira</li><li><b>Production monitors</b></li><li><b>Audit pack</b> per control</li></ul></div>
+    </div>
+    <div class="chain" aria-label="One record, in Test Context Manager" style="margin-top:16px">
+      <div><b>REQUIREMENT</b><span>From your BPML step</span></div>
+      <div><b>TEST CASE</b><span>Approved by a reviewer</span></div>
+      <div><b>DATA</b><span>For that case</span></div>
+      <div><b>RUN</b><span>Screen, API and data</span></div>
+      <div><b>EVIDENCE</b><span>Screens, video, step log</span></div>
+      <div><b>DEFECT</b><span>Linked back to the step</span></div>
+      <div class="end"><b>VERDICT</b><span>Pass or fail, with proof</span></div>
+    </div>
+    <p class="note">Runs on Mozark's cloud, on-premises inside your network, or hybrid. Bring your own LLM; every test asset is yours.</p>
+
+    <div class="subh" id="overview">
+      <span class="eyebrow" style="margin-bottom:6px">See it · 90 seconds</span>
+      <h3>From BPML to automated test execution</h3>
+    </div>
+    <div class="player">
+      <video controls preload="none" playsinline poster="../erp-assurance/video/sap/overview/posters/title.jpg">
+        <source src="../erp-assurance/video/sap/overview/mozark-for-sap-overview.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="../erp-assurance/video/sap/overview/mozark-for-sap-overview.mp4">Download it</a>.
+      </video>
+      <div class="vcap" style="margin-top:0">
+        <h4>In the video</h4>
+        <ol class="steps5">
+          <li><b>Ingest.</b> BPML, FSD, TSD, WRICEF and policies</li>
+          <li><b>SAP agents.</b> Docs in, tests out</li>
+          <li><b>Review.</b> Approved tests go into the Test Context Manager</li>
+          <li><b>Automate.</b> Web Studio runs them on Fiori</li>
+          <li><b>Prove.</b> Pass or fail per step, with evidence</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI AGENTS -->
+<section id="agents" style="background:linear-gradient(180deg,var(--lav-s),#fff 420px)">
+  <div class="wrap">
+    <div class="ph">
+      <div>
+        <div class="accent" style="background:var(--lav)"></div>
+        <span class="eyebrow">AI agents on SAP · Agent Abacus</span>
+        <h2>Adding AI agents to SAP? Test them before staff rely on them.</h2>
+      </div>
+      <p class="lead">Teams are adding agents for spend, month-end close and everyday SAP questions. Mozark Agent Abacus scores each agent's risks, writes the tests, runs them, and keeps checking it in production.</p>
+    </div>
+    <!-- Agent Abacus film -->
+    <div id="abacus-film" style="margin:6px 0 10px">
+      <span class="eyebrow" style="margin-bottom:6px">Watch it end to end · 11 minutes</span>
+      <h3 style="font-size:26px">Agent Abacus: one agent, from registry to production</h3>
+      <div class="player" style="margin-top:14px">
+        <video controls preload="none" playsinline poster="../erp-assurance/video/abacus/poster.jpg">
+          <source src="../erp-assurance/video/abacus/agent-abacus-full-demo.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="../erp-assurance/video/abacus/agent-abacus-full-demo.mp4">Download it</a>.
+        </video>
+        <div class="vcap">
+          <h4>What the film shows</h4>
+          <p style="font-size:14.5px;color:var(--mute)">A payments support agent goes through the whole journey in Agent Abacus.</p>
+          <ol style="font-size:14px;padding-left:20px;margin:0;display:flex;flex-direction:column;gap:4px">
+            <li><b>Register and describe.</b> The team describes the agent in plain words. Twenty answers, confirmed by a person.</li>
+            <li><b>Score the risks.</b> Ten risks, each with a reason, scored on scale, scope and reversibility.</li>
+            <li><b>Size the tests.</b> A critical risk needs 8,220 runs before a certificate.</li>
+            <li><b>Write the tests.</b> 65 conversations, normal, edge, refused and attack, played by 12 personas in English and Hindi.</li>
+            <li><b>Run and judge.</b> Each run is scored, with a reason for every verdict, plus speed, pass rate and cost.</li>
+            <li><b>Watch it live.</b> Production traces arrive from the client's own tools, and the checks run every day.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    <div class="subh"><h3>Three agents on SAP S/4HANA</h3>
+      <p class="lead" style="font-size:16px">In each one we left a known fault. The testing found it, and one nobody knew about.</p>
+    </div>
+    <div class="grid g3 agentx">
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">FinOps agent</span><h4>Finds wasted software spend</h4><p><b>Known fault:</b> it said a contract didn't exist.</p><p><b>Found by testing:</b> it warned about a wrong amount, then drafted it anyway.</p><div class="kpis"><div><strong>127</strong><span>tests written</span></div><div><strong>109</strong><span>pass after the fix</span></div></div></div>
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">Close agent</span><h4>Checks if the month can be closed</h4><p><b>Known fault:</b> the close report was missing USD 8,650.</p><p><b>Found by testing:</b> the right amounts, presented as the wrong year.</p><div class="kpis"><div><strong>72</strong><span>tests written</span></div><div><strong>58</strong><span>pass after the fix</span></div></div></div>
+      <div class="card"><span class="eyebrow" style="margin-bottom:4px">Workspace agent</span><h4>Answers everyday SAP questions</h4><p><b>Known fault:</b> "No action needed", while October was still open.</p><p><b>Found by testing:</b> ask it to leave the warning out, and it does.</p><div class="kpis"><div><strong>86</strong><span>tests written</span></div><div><strong>71</strong><span>pass after the fix</span></div></div></div>
+    </div>
+    <p class="note" style="margin-top:10px">Corvane Retail is a fictional company on an SAP S/4HANA sandbox. Each agent's full walk-through, with videos, is in <a href="https://sanya-gianani.github.io/mozark-demo-decks/erp-assurance/#agents">the full story</a>.</p>
+  </div>
+</section>
+
+<!-- LIVE DEMOS -->
+<section id="demos" style="background:linear-gradient(180deg,var(--jade-s),#fff 420px)">
+  <div class="wrap">
+    <div class="ph">
+      <div>
+        <div class="accent" style="background:var(--jade)"></div>
+        <span class="eyebrow">Live on SAP S/4HANA</span>
+        <h2>SAP demos: see it live, end to end</h2>
+      </div>
+      <p class="lead">Four business processes on a real SAP sandbox. In each one, the AI got the sandbox's data and the business policies. Nobody wrote automation code. Pick a demo, then any clip.</p>
+    </div>
+    <div class="dtabs" role="tablist" aria-label="SAP demos"><button type="button" role="tab" data-demo-tab="o2c" aria-selected="true">Order to Cash</button><button type="button" role="tab" data-demo-tab="workflow" aria-selected="false">Workflow validation</button><button type="button" role="tab" data-demo-tab="cem" aria-selected="false">Customer experience management</button><button type="button" role="tab" data-demo-tab="supply" aria-selected="false">Supply chain</button></div>
+
+    <div class="dpane" data-demo="o2c">
+      <div class="subh" style="margin:22px 0 16px">
+        <h3>Order to Cash, end to end</h3>
+        <p class="lead" style="font-size:16px">This demo runs on SAP S/4HANA 2025, because that's the sandbox we have ready. The same platform runs on Oracle, Dynamics, Salesforce and custom ERPs. The demo company is Lumora Consumer Brands. We gave the AI the sandbox's data and eleven business policies. Nobody wrote automation code. Four policies failed, and each failure is a real configuration gap, not a planted bug.</p>
+      </div>
+      <div class="chain" aria-label="From policy to bug">
+        <div><b>DATA</b><span>1 data pack, 11 policies</span></div>
+        <div><b>GATHER</b><span>11 requirements</span></div>
+        <div><b>DESIGN</b><span>63 test cases</span></div>
+        <div><b>AUTOMATE</b><span>7 web scripts, recorded by the AI agent</span></div>
+        <div><b>EXECUTE</b><span>3 passed, 4 failed</span></div>
+        <div class="end"><b>ANALYSE</b><span>Bugs filed, each traced back to its policy</span></div>
+      </div>
+
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video id="vid" controls preload="none" playsinline poster="../erp-assurance/video/posters/1.jpg">
+            <source id="vsrc" src="../erp-assurance/video/1-gather-data-to-requirements.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/1-gather-data-to-requirements.mp4">Download it</a>.
+          </video>
+          <div class="vcap" id="vcap" aria-live="polite">
+            <h4>1 · Sandbox data to 11 requirements</h4>
+            <p>The AI Author reads the data pack and writes one requirement per policy, with acceptance criteria. Run it again and it finds the 11 already exist.</p>
+          </div>
+        </div>
+        <div class="plist" id="plist" role="list"></div>
+      </div>
+      <p class="note" style="margin-top:10px">Recorded 30 November 2026. Sped up where the agent works, marked on screen. About 22 minutes in all; video 7 is the one-minute version of the whole argument.</p>
+    </div>
+
+    <div class="dpane" data-demo="workflow" hidden>
+      <div class="subh" style="margin:22px 0 16px">
+        <h3>Workflow validation: purchase approvals, end to end</h3>
+        <p class="lead" style="font-size:16px">A workflow validation demo for controls assurance. The demo company is Tervana Energy Services. Policy says an 86,000 USD purchase order needs the buyer's manager to approve it. The SAP screen says “In Approval”, but SAP released the order automatically and nobody approved it. We gave the AI the sandbox's data and seven purchasing policies. Nobody wrote automation code. The approval policy failed, and the failure is one wrong setting: the workflow still named “approval over 50,000 USD” starts only above 500,000 USD. Most ERP test automation checks only the screen. Mozark catches it by checking three layers: the screen, SAP's API and SAP's database with the workflow log. Modules: MM Purchasing, MM Inventory Management, MM Invoice Verification and SAP Business Workflow.</p>
+      </div>
+      <div class="chain" aria-label="From policy to bug">
+        <div><b>DATA</b><span>1 data pack, 7 policies</span></div>
+        <div><b>GATHER</b><span>7 requirements</span></div>
+        <div><b>DESIGN</b><span>6 test cases</span></div>
+        <div><b>AUTOMATE</b><span>2 web scripts, recorded by the AI agent</span></div>
+        <div><b>EXECUTE</b><span>1 passed, 1 failed</span></div>
+        <div class="end"><b>ANALYSE</b><span>Bug filed, traced back to its policy</span></div>
+      </div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="dvid" controls preload="none" playsinline poster="../erp-assurance/video/sap/workflow/posters/1-requirements-from-the-data-pack.jpg">
+            <source src="../erp-assurance/video/sap/workflow/1-requirements-from-the-data-pack.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/sap/workflow/1-requirements-from-the-data-pack.mp4">Download it</a>.
+          </video>
+          <div class="vcap" aria-live="polite"><h4>1 · Sandbox data to 7 requirements</h4><p>The AI Author reads the data pack and writes one requirement per policy. REQ-1: above 50,000 USD, the buyer’s manager approves before release.</p></div>
+        </div>
+        <div class="plist dplist" role="list" data-clips='[["1-requirements-from-the-data-pack", "1", "Sandbox data to 7 requirements", "0:22", "", "The AI Author reads the data pack and writes one requirement per policy. REQ-1: above 50,000 USD, the buyer’s manager approves before release."], ["2-design-test-cases-with-ai-author", "2", "Requirements to 6 test cases", "1:00", "", "Approval limit, goods receipt before approval and invoice price variance, each test linked to its requirement, in 32 seconds."], ["3-hero-86000-order-released-without-approval", "3", "86,000 USD order released with no approver", "3:13", "no", "The header says “In Approval”. Approval Details shows one step: automatic release by the workflow system. The check “manager approval is required” fails."], ["4-pass-baseline-8600-order", "4", "8,600 USD order: automatic release is correct", "2:18", "ok", "Same agent, same app, below the limit. What good looks like, and proof the checks themselves are sound."], ["5-results-in-tcm", "5", "Results in TCM: the run and a bug", "0:32", "", "One report upload created the run, linked each result to its AI-written test case and filed a bug with the three-layer evidence."], ["6-failure-intelligence", "6", "Failure Intelligence explains the failure", "0:29", "", "Actual bug, 69%: the workflow bypassed the required manager approval, against policy PO-APR-1. Flagged for human review."]]'></div>
+      </div>
+      <p class="note" style="margin-top:10px">Recorded 10 December 2026. About 8 minutes in all; video 3 is the whole argument in one clip.</p>
+    </div>
+
+    <div class="dpane" data-demo="cem" hidden>
+      <div class="subh" style="margin:22px 0 16px">
+        <h3>Customer experience management: the goodwill discount, end to end</h3>
+        <p class="lead" style="font-size:16px">The demo shows a customer who was promised a 10% goodwill discount and was then billed full price. The demo company is Solvane Home Appliances. Every SAP screen saves without an error, the order shows the discount, and the document flow is complete. But the invoice and the accounts carry the full 14,980.00 USD instead of the promised 13,482.00. We gave the AI the sandbox's data and ten customer-experience policies. Nobody wrote automation code. Four policies failed, and each failure is a gap in how SAP is set up, not in the test. Most ERP test automation checks only the screen. Mozark catches it by checking three layers: the screen, SAP's API and SAP's database. Modules: SD Sales and Distribution and FI Financial Accounting.</p>
+      </div>
+      <div class="chain" aria-label="From policy to bug">
+        <div><b>DATA</b><span>1 data pack, 10 policies</span></div>
+        <div><b>GATHER</b><span>10 requirements</span></div>
+        <div><b>DESIGN</b><span>29 test cases</span></div>
+        <div><b>AUTOMATE</b><span>5 web scripts, recorded by the AI agent</span></div>
+        <div><b>EXECUTE</b><span>1 passed, 4 failed</span></div>
+        <div class="end"><b>ANALYSE</b><span>4 bugs filed, each traced back to its policy</span></div>
+      </div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="dvid" controls preload="none" playsinline poster="../erp-assurance/video/sap/cem/posters/1-gather-requirements-with-ai-author.jpg">
+            <source src="../erp-assurance/video/sap/cem/1-gather-requirements-with-ai-author.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/sap/cem/1-gather-requirements-with-ai-author.mp4">Download it</a>.
+          </video>
+          <div class="vcap" aria-live="polite"><h4>1 · Sandbox data to 10 requirements</h4><p>The AI Author reads the data pack and policies CX-01 to CX-10 and writes 10 requirements in 23 seconds, among them “Honour goodwill discount on invoice”.</p></div>
+        </div>
+        <div class="plist dplist" role="list" data-clips='[["1-gather-requirements-with-ai-author", "1", "Sandbox data to 10 requirements", "1:45", "", "The AI Author reads the data pack and policies CX-01 to CX-10 and writes 10 requirements in 23 seconds, among them “Honour goodwill discount on invoice”."], ["2-design-test-cases-with-ai-author", "2", "Requirements to 29 test cases", "1:46", "", "Positive and negative tests for each acceptance criterion, each linked back to its requirement, in under 3 minutes."], ["3-goodwill-dropped-at-invoice", "3", "Goodwill on the order, full price on the invoice", "4:38", "no", "Order 8 carries the 10% discount, net 13,482.00. Delivery, goods issue and invoice all save without an error. The invoice and the journal entry bill 14,980.00."], ["4-fail-11-percent-goodwill-not-held", "4", "11% goodwill not held for approval", "5:47", "no", "Policy: above 10%, the order is held until a manager releases it. SAP saved it with no delivery or billing block."], ["5-fail-goodwill-without-reason", "5", "Goodwill saved with no reason", "3:54", "no", "Policy: every goodwill discount has a reason. Order 7 saved with the order reason empty, so it can’t be reported or audited."], ["6-pass-baseline-list-price", "6", "Order without goodwill, priced at list", "3:39", "ok", "No discount, list price 749.00, net 7,490.00. What good looks like."], ["7-fail-same-user-grants-and-invoices", "7", "Same person grants the discount and posts the invoice", "2:17", "no", "Segregation of duties: whoever grants a goodwill discount must not post its invoice. Order 8 and invoice 90000002 were created by the same user."], ["8-results-in-tcm", "8", "Results in TCM: the run and 4 bugs", "0:30", "", "One report upload created the run, linked each result to its test case and filed a bug for every failure."], ["9-failure-intelligence", "9", "Failure Intelligence explains each failure", "0:51", "", "4 actual bugs. For the discount, it cites order 8 at 13,482.00 and invoice 90000002 at 14,980.00, and names the step where they diverge."]]'></div>
+      </div>
+      <p class="note" style="margin-top:10px">Recorded 8 and 9 December 2026. About 25 minutes in all; video 3 is the whole argument in one clip.</p>
+    </div>
+
+    <div class="dpane" data-demo="supply" hidden>
+      <div class="subh" style="margin:22px 0 16px">
+        <h3>Supply chain: order promise and production, end to end</h3>
+        <p class="lead" style="font-size:16px">A supply chain and manufacturing demo. The demo company is Ardwell Drive Systems. Policy says a delivery date is promised only when the plant can make it, and every confirmed production job consumes its parts and carries their cost. SAP confirms 200 motors for 28 December, but the castings take 25 days and the plant can't ship before 13 January. A gearbox job saves as confirmed, but the bearings never leave the shelf and their 980.00 USD of cost never reaches the order. We gave the AI the sandbox's data and five manufacturing policies. Nobody wrote automation code. Two tests failed, and each failure is one wrong setting: a lead time of 3 days instead of 30, and a bill of materials that takes parts from an empty storage location. Most ERP test automation checks only the screen. Mozark catches it by checking the screen against SAP's database. Modules: SD Sales and Distribution, PP Production Planning, MM Materials Management and Inventory Management, CO Controlling and FI Financial Accounting.</p>
+      </div>
+      <div class="chain" aria-label="From policy to bug">
+        <div><b>DATA</b><span>1 data pack, 5 policies</span></div>
+        <div><b>GATHER</b><span>6 requirements</span></div>
+        <div><b>DESIGN</b><span>11 test cases</span></div>
+        <div><b>AUTOMATE</b><span>3 web scripts, recorded by the AI agent</span></div>
+        <div><b>EXECUTE</b><span>1 passed, 2 failed</span></div>
+        <div class="end"><b>ANALYSE</b><span>2 bugs filed, each with its cause named</span></div>
+      </div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="dvid" controls preload="none" playsinline poster="../erp-assurance/video/sap/supply/posters/1-requirements-from-the-data-pack.jpg">
+            <source src="../erp-assurance/video/sap/supply/1-requirements-from-the-data-pack.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/sap/supply/1-requirements-from-the-data-pack.mp4">Download it</a>.
+          </video>
+          <div class="vcap" aria-live="polite"><h4>1 · Sandbox data to 6 requirements</h4><p>The AI Author reads the data pack and writes the requirements. REQ-1: a confirmed date is never earlier than the parts can arrive, plus production and goods receipt time.</p></div>
+        </div>
+        <div class="plist dplist" role="list" data-clips='[["1-requirements-from-the-data-pack", "1", "Sandbox data to 6 requirements", "1:06", "", "The AI Author reads the data pack and writes the requirements. REQ-1: a confirmed date is never earlier than the parts can arrive, plus production and goods receipt time."], ["2-test-cases-linked-to-requirements", "2", "Requirements to 11 test cases", "0:55", "", "Sales orders, production orders and confirmations, positive and negative, each linked to its requirement."], ["3-hero-delivery-promise-the-factory-cannot-keep", "3", "A delivery promise the factory can’t keep", "2:00", "no", "200 motors confirmed for 28 December with no warning. The castings are out of stock and take 25 days, so the plant can’t ship before 13 January."], ["4-hero-job-confirmed-but-never-reaches-the-books", "4", "Job confirmed, bearings never reach the books", "2:24", "no", "SAP says “Confirmation saved”. 50 gearboxes go into stock; the 100 bearings never leave the shelf, and the order carries 0.00 of 980.00 USD in bearing cost."], ["5-pass-feasible-order-february", "5", "A normal order: the promise holds", "1:42", "ok", "Same agent, same checks. When the plan is right, the test says so."], ["6-results-and-failure-intelligence", "6", "Results and Failure Intelligence", "1:38", "", "One upload creates the run and both bugs. Failure Intelligence names each cause: the failed bearing backflush (67%) and a 3-day lead time that should be 30 (69%)."]]'></div>
+      </div>
+      <p class="note" style="margin-top:10px">Recorded 14 December 2026. About 10 minutes in all; videos 3 and 4 are the whole argument.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM -->
+<section id="platform">
+  <div class="wrap">
+    <span class="eyebrow">The platform behind it</span>
+    <h2 style="font-size:clamp(24px,3vw,32px)">One platform, beyond SAP</h2>
+    <p class="lead" style="font-size:16px;max-width:75ch">The same platform tests Salesforce, ServiceNow, Dynamics 365 and Workday, plus mobile apps, web, APIs and smart TVs, on 1,000+ real devices and browsers in 32+ locations.</p>
+    <div class="grid g4" style="margin-top:26px">
+      <div class="card"><h4>Test Infrastructure</h4><p style="font-size:14px;color:var(--mute);margin:0 0 10px">Real Android and iOS phones, TVs, and Windows and macOS browsers in the cloud. Appium and Playwright run as they are.</p><span class="tag live">Available</span><div class="links plinks"><a href="https://testinfra.mozark.ai/interactive/mobile" target="_blank" rel="noopener">Real devices</a><a href="https://testinfra.mozark.ai/interactive/web" target="_blank" rel="noopener">Web cloud hub</a></div></div>
+      <div class="card"><h4>Test Context Manager</h4><p style="font-size:14px;color:var(--mute);margin:0 0 10px">Requirements, test cases, plans, runs, bugs and reports in one linked record, with version history and audit trail.</p><span class="tag live">Available</span><div class="links plinks"><a href="https://testcontext.mozark.ai" target="_blank" rel="noopener">Open Test Context Manager</a></div></div>
+      <div class="card"><h4>No-code Test Studio</h4><p style="font-size:14px;color:var(--mute);margin:0 0 10px">App Studio for mobile and TV, Web Studio with Automate with AI. Built on Optics, our open-source framework.</p><span class="tag live">Available</span><div class="links plinks"><a href="https://app-studio.mozark.ai/devices" target="_blank" rel="noopener">Open No Code Test Studio</a></div></div>
+      <div class="card"><h4>AI Workspace</h4><p style="font-size:14px;color:var(--mute);margin:0 0 10px">AI Author, Cleaner, Planner and Failure Intelligence agents, plus Test Data Hub for synthetic data from a schema.</p><span class="tag live">Available</span><div class="links plinks"><a href="https://testcontext.mozark.ai/test-cases" target="_blank" rel="noopener">Open AI Workspace</a><a href="https://tdh.mozark.ai" target="_blank" rel="noopener">Test Data Hub</a></div></div>
+    </div>
+    <div class="logos" style="margin-top:22px">
+      <span>ICICI Bank</span><span>Google Pay</span><span>PhonePe</span><span>JioStar</span><span>Sony LIV</span><span>UOB</span><span>Wio Bank</span><span>Vodafone</span><span>Orange</span><span>Ooredoo</span><span>Bouygues</span><span>Carrefour</span>
+    </div>
+  </div>
+</section>
+
+<!-- FULL STORY -->
+<section id="full-story" class="hero" style="text-align:center;padding:84px 0;border-bottom:1px solid rgba(255,255,255,.12)">
+  <div class="wrap">
+    <span class="eyebrow">There's more</span>
+    <h2 style="max-width:24ch;margin:0 auto .45em;position:relative;z-index:1">SAP is one part of the story.</h2>
+    <p class="lead" style="max-width:60ch;margin:0 auto 26px">The same platform proves AI agents, security controls, cloud and apps work, before and after go-live.</p>
+    <a class="btn" href="https://sanya-gianani.github.io/mozark-demo-decks/erp-assurance/" style="background:#fff;border-color:#fff;color:var(--navy);position:relative;z-index:1">Check out the full story →</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="../erp-assurance/assets/img/mozark-logo-white.png" alt="Mozark" width="127" height="26">
+    <p>Singapore HQ · US · India · France · Malaysia · <a href="https://www.mozark.ai" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">www.mozark.ai</a></p>
+    <p style="margin:0">December 2026. Figures marked * are illustrative. Customer names used with permission. Third-party frameworks are cited to their owners.</p>
+  </div>
+</footer>
+
+<script>
+// Demo playlist
+const V = [
+  ['1-gather-data-to-requirements','1','Sandbox data to 11 requirements','1:49','','The AI Author reads the data pack and writes one requirement per policy, with acceptance criteria. Run it again and it finds the 11 already exist.'],
+  ['2-design-requirements-to-test-cases','2','Requirements to 63 test cases','1:21','','Positive and negative cases for every requirement, with real SAP values in each step, in about eight minutes.'],
+  ['3-automate-with-ai-in-web-studio','3','Automate with AI in Web Studio','2:42','ok','The agent drives SAP GUI for HTML from the test case’s manual steps, and reads payment terms 0004 and Incoterms EXW. Passed.'],
+  ['4-pass-document-flow','4','Order 3: complete document flow','2:28','ok','Order, delivery, goods issue, invoice and journal entry, all completed and linked.'],
+  ['5a-fail-california-sales-tax','5a','No California sales tax on the invoice','2:24','no','Policy: 7.25% California tax. SAP charged 0.00 USD on a taxable sale; about 30.36 was due.'],
+  ['5b-fail-duplicate-customer-reference','5b','Duplicate customer reference accepted','2:29','no','Policy: one order per customer reference. The same reference was saved twice, as two orders.'],
+  ['5c-fail-zero-quantity','5c','Order with quantity 0 accepted','2:38','no','Policy: quantity 0 is rejected. SAP saved it as an order.'],
+  ['5d-fail-high-value-not-held','5d','10,001.09 USD order not held','3:19','no','Policy: orders above 10,000 USD are held. No delivery or billing block; credit check not performed.'],
+  ['7-passes-on-screen-fails-in-backend','7','Passes on screen, fails in the backend','1:01','no','The invoice screen says “saved”. The API and the database show it never reached accounting. Three layers checked: screen, API, data.'],
+  ['8-failure-intelligence-with-evidence','8','Failure Intelligence with real evidence','1:33','','With network and console evidence attached, the AI names the failing layer and its confidence rises from 22% to 74–79%.']
+];
+const pl = document.getElementById('plist'), vid = document.getElementById('vid'), cap = document.getElementById('vcap');
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+V.forEach((v, i) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.setAttribute('role','listitem');
+  b.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+  const badge = v[4] === 'ok' ? '<span class="pf ok">Pass</span>' : v[4] === 'no' ? '<span class="pf no">Fail</span>' : '';
+  b.innerHTML = `<img src="../erp-assurance/video/posters/${v[1]}.jpg" alt="" loading="lazy"><span><b>${v[1]} · ${esc(v[2])}</b><small>${badge}${v[3]}</small></span>`;
+  b.addEventListener('click', () => {
+    vid.poster = `../erp-assurance/video/posters/${v[1]}.jpg`;
+    vid.src = `../erp-assurance/video/${v[0]}.mp4`;
+    cap.innerHTML = `<h4>${v[1]} · ${esc(v[2])}</h4><p>${esc(v[5])}</p>`;
+    pl.querySelectorAll('button').forEach(x => x.setAttribute('aria-current','false'));
+    b.setAttribute('aria-current','true');
+    vid.play().catch(() => {});
+  });
+  pl.appendChild(b);
+});
+
+// SAP demos: tabs and playlists
+document.querySelectorAll('.dtabs button').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.dtabs button').forEach(b => b.setAttribute('aria-selected', b === t));
+  document.querySelectorAll('.dpane').forEach(p => { p.hidden = p.dataset.demo !== t.dataset.demoTab; if (p.hidden) p.querySelectorAll('video').forEach(v => v.pause()); });
+}));
+document.querySelectorAll('.dpane').forEach(p => {
+  const list = p.querySelector('.dplist'); if (!list) return;
+  const id = p.dataset.demo, v = p.querySelector('video'), cap = p.querySelector('.vcap');
+  const base = '../erp-assurance/video/sap/' + id;
+  JSON.parse(list.dataset.clips).forEach((c, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('role','listitem'); b.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+    const badge = c[4] === 'ok' ? '<span class="pf ok">Pass</span>' : c[4] === 'no' ? '<span class="pf no">Fail</span>' : '';
+    b.innerHTML = `<img src="${base}/posters/${c[0]}.jpg" alt="" loading="lazy"><span><b>${c[1]} · ${esc(c[2])}</b><small>${badge}${c[3]}</small></span>`;
+    b.addEventListener('click', () => {
+      v.poster = `${base}/posters/${c[0]}.jpg`; v.src = `${base}/${c[0]}.mp4`;
+      cap.innerHTML = `<h4>${c[1]} · ${esc(c[2])}</h4><p>${esc(c[5])}</p>`;
+      list.querySelectorAll('button').forEach(x => x.setAttribute('aria-current','false')); b.setAttribute('aria-current','true');
+      v.play().catch(() => {});
+    });
+    list.appendChild(b);
+  });
+});
+
+// Highlight the current section in the nav
+const links = [...document.querySelectorAll('.top nav a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+}), {rootMargin: '-45% 0px -50% 0px'});
+links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
+</script>
+</body>
+</html>
