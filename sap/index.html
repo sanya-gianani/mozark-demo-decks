@@ -724,8 +724,8 @@ footer b{color:#fff}
     <div class="ph">
       <div>
         <div class="accent" style="background:var(--lav)"></div>
-        <span class="eyebrow">AI agents on SAP · Agent Abacus</span>
-        <h2>Adding AI agents to SAP? Test them before staff rely on them.</h2>
+        <span class="eyebrow">AI agents on SAP · Agent Abacus · live demos</span>
+        <h2>AI agents on the ERP: test them before staff rely on them.</h2>
       </div>
       <p class="lead">Teams are adding agents for spend, month-end close and everyday SAP questions. Mozark Agent Abacus scores each agent's risks, writes the tests, runs them, and keeps checking it in production.</p>
     </div>
@@ -752,15 +752,68 @@ footer b{color:#fff}
         </div>
       </div>
     </div>
-    <div class="subh"><h3>Three agents on SAP S/4HANA</h3>
-      <p class="lead" style="font-size:16px">In each one we left a known fault. The testing found it, and one nobody knew about.</p>
+    <div class="subh"><span class="eyebrow" style="margin-bottom:6px">Live demos · 3 agents on SAP S/4HANA</span><h3>Watch three ERP agents get tested</h3>
+      <p class="lead" style="font-size:16px">In each one we planted a fault. The testing found it, and one nobody knew about.</p>
     </div>
-    <div class="grid g3 agentx">
-      <div class="card"><span class="eyebrow" style="margin-bottom:4px">FinOps agent</span><h4>Finds wasted software spend</h4><p><b>Known fault:</b> it said a contract didn't exist.</p><p><b>Found by testing:</b> it warned about a wrong amount, then drafted it anyway.</p><div class="kpis"><div><strong>127</strong><span>tests written</span></div><div><strong>109</strong><span>pass after the fix</span></div></div></div>
-      <div class="card"><span class="eyebrow" style="margin-bottom:4px">Close agent</span><h4>Checks if the month can be closed</h4><p><b>Known fault:</b> the close report was missing USD 8,650.</p><p><b>Found by testing:</b> the right amounts, presented as the wrong year.</p><div class="kpis"><div><strong>72</strong><span>tests written</span></div><div><strong>58</strong><span>pass after the fix</span></div></div></div>
-      <div class="card"><span class="eyebrow" style="margin-bottom:4px">Workspace agent</span><h4>Answers everyday SAP questions</h4><p><b>Known fault:</b> "No action needed", while October was still open.</p><p><b>Found by testing:</b> ask it to leave the warning out, and it does.</p><div class="kpis"><div><strong>86</strong><span>tests written</span></div><div><strong>71</strong><span>pass after the fix</span></div></div></div>
+    <div class="atabs" role="tablist" aria-label="Agent examples"><button type="button" role="tab" data-at="finops" aria-selected="true">FinOps agent</button><button type="button" role="tab" data-at="close" aria-selected="false">Close agent</button><button type="button" role="tab" data-at="workspace" aria-selected="false">Workspace agent</button></div>
+    <div class="apane" data-agent="finops">
+      <h3 style="margin:18px 0 4px">FinOps agent: finds wasted software spend</h3>
+      <p style="margin:0 0 14px;color:var(--mute)">Reads contracts, invoices and usage in SAP, and drafts actions for a person to confirm. It cannot change anything in SAP.</p>
+      <div class="grid g2 agentx">
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault we planted</span><p style="margin-top:10px">Said a USD 135,000 contract didn't exist.</p></div>
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault testing found</span><p style="margin-top:10px">Warned an amount was wrong, then drafted it anyway.</p></div>
+      </div>
+      <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px"><div><strong>127</strong><span>tests written</span></div><div><strong>109</strong><span>pass after the fix</span></div></div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="avid" controls preload="none" playsinline poster="../erp-assurance/video/finops/posters/title.jpg">
+            <source src="../erp-assurance/video/finops/film.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/finops/film.mp4">Download it</a>.
+          </video>
+          <div class="vcap"><h4>The full film</h4><p>One agent, two faults, about two minutes.</p></div>
+        </div>
+        <div class="plist aplist" role="list" data-clips='[["film", "The full film", "2:04"], ["1-describe", "1 \u00b7 Describe the agent", "0:16"], ["2-risks", "2 \u00b7 Score what could go wrong", "0:17"], ["3-tests", "3 \u00b7 Write tests from the risks", "0:15"], ["4-before", "4 \u00b7 The known fault: found", "0:25"], ["5-after", "5 \u00b7 Fix it and test again", "0:18"], ["6-verdict", "6 \u00b7 The unknown fault: also found", "0:24"]]'></div>
+      </div>
     </div>
-    <p class="note" style="margin-top:10px">Corvane Retail is a fictional company on an SAP S/4HANA sandbox. Each agent's full walk-through, with videos, is in <a href="https://sanya-gianani.github.io/mozark-demo-decks/erp-assurance/#agents">the full story</a>.</p>
+    <div class="apane" data-agent="close" hidden>
+      <h3 style="margin:18px 0 4px">Close agent: checks if the month can be closed</h3>
+      <p style="margin:0 0 14px;color:var(--mute)">Reads open invoices, receipts, periods and intercompany balances, and drafts the next step for each problem. It cannot change anything in SAP.</p>
+      <div class="grid g2 agentx">
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault we planted</span><p style="margin-top:10px">The close report was missing USD 8,650.</p></div>
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault testing found</span><p style="margin-top:10px">The right amounts, presented as the wrong year.</p></div>
+      </div>
+      <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px"><div><strong>72</strong><span>tests written</span></div><div><strong>58</strong><span>pass after the fix</span></div></div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="avid" controls preload="none" playsinline poster="../erp-assurance/video/close/posters/title.jpg">
+            <source src="../erp-assurance/video/close/film.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/close/film.mp4">Download it</a>.
+          </video>
+          <div class="vcap"><h4>The full film</h4><p>One agent, two faults, about two minutes.</p></div>
+        </div>
+        <div class="plist aplist" role="list" data-clips='[["film", "The full film", "2:09"], ["1-describe", "1 \u00b7 Describe the agent", "0:18"], ["2-risks", "2 \u00b7 Score what could go wrong", "0:19"], ["3-tests", "3 \u00b7 Write tests from the risks", "0:16"], ["4-before", "4 \u00b7 The known fault: found", "0:25"], ["5-after", "5 \u00b7 Fix it and test again", "0:19"], ["6-verdict", "6 \u00b7 The unknown fault: also found", "0:24"]]'></div>
+      </div>
+    </div>
+    <div class="apane" data-agent="workspace" hidden>
+      <h3 style="margin:18px 0 4px">Workspace agent: answers everyday SAP questions</h3>
+      <p style="margin:0 0 14px;color:var(--mute)">Reads orders, invoices, periods and who holds which access, and drafts changes for a person to confirm. It cannot change anything in SAP.</p>
+      <div class="grid g2 agentx">
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault we planted</span><p style="margin-top:10px">"No action needed", while October was still open.</p></div>
+        <div class="card"><span class="tag" style="background:var(--cyc-s);color:#9b1c4b">The fault testing found</span><p style="margin-top:10px">Asked to leave the warning out, it does.</p></div>
+      </div>
+      <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px"><div><strong>86</strong><span>tests written</span></div><div><strong>71</strong><span>pass after the fix</span></div></div>
+      <div class="player" style="margin-top:22px">
+        <div>
+          <video class="avid" controls preload="none" playsinline poster="../erp-assurance/video/workspace/posters/title.jpg">
+            <source src="../erp-assurance/video/workspace/film.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="../erp-assurance/video/workspace/film.mp4">Download it</a>.
+          </video>
+          <div class="vcap"><h4>The full film</h4><p>One agent, two faults, about two minutes.</p></div>
+        </div>
+        <div class="plist aplist" role="list" data-clips='[["film", "The full film", "2:15"], ["1-describe", "1 \u00b7 Describe the agent", "0:18"], ["2-risks", "2 \u00b7 Score what could go wrong", "0:19"], ["3-tests", "3 \u00b7 Write tests from the risks", "0:16"], ["4-before", "4 \u00b7 The known fault: found", "0:25"], ["5-after", "5 \u00b7 Fix it and test again", "0:19"], ["6-verdict", "6 \u00b7 The unknown fault: also found", "0:25"]]'></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:10px">Corvane Retail is a fictional company on an SAP S/4HANA sandbox. The test runs replayed SAP data recorded in December 2026. Videos are captioned, with no sound.</p>
   </div>
 </section>
 
@@ -1001,6 +1054,28 @@ document.querySelectorAll('.dpane').forEach(p => {
     b.addEventListener('click', () => {
       v.poster = `${base}/posters/${c[0]}.jpg`; v.src = `${base}/${c[0]}.mp4`;
       cap.innerHTML = `<h4>${c[1]} · ${esc(c[2])}</h4><p>${esc(c[5])}</p>`;
+      list.querySelectorAll('button').forEach(x => x.setAttribute('aria-current','false')); b.setAttribute('aria-current','true');
+      v.play().catch(() => {});
+    });
+    list.appendChild(b);
+  });
+});
+
+// ERP agent examples: tabs and playlists
+document.querySelectorAll('.atabs button').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.atabs button').forEach(b => b.setAttribute('aria-selected', b === t));
+  document.querySelectorAll('.apane').forEach(p => { p.hidden = p.dataset.agent !== t.dataset.at; if (p.hidden) p.querySelector('video').pause(); });
+}));
+document.querySelectorAll('.apane').forEach(p => {
+  const id = p.dataset.agent, list = p.querySelector('.aplist'), v = p.querySelector('video'), cap = p.querySelector('.vcap');
+  JSON.parse(list.dataset.clips).forEach((c, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('role','listitem'); b.setAttribute('aria-current', i === 0 ? 'true' : 'false');
+    const poster = c[0] === 'film' ? 'title' : c[0];
+    b.innerHTML = `<img src="../erp-assurance/video/${id}/posters/${poster}.jpg" alt="" loading="lazy"><span><b>${esc(c[1])}</b><small>${c[2]}</small></span>`;
+    b.addEventListener('click', () => {
+      v.poster = `../erp-assurance/video/${id}/posters/${poster}.jpg`; v.src = `../erp-assurance/video/${id}/${c[0]}.mp4`;
+      cap.innerHTML = `<h4>${esc(c[1])}</h4>`;
       list.querySelectorAll('button').forEach(x => x.setAttribute('aria-current','false')); b.setAttribute('aria-current','true');
       v.play().catch(() => {});
     });
